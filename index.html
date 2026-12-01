@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metas que se cumplen · Taller de planeación con IA · Distilled Innovation</title>
+<link rel="icon" type="image/png" href="assets/brand/favicon.png">
+<meta name="description" content="Taller práctico de Distilled Innovation para equipos directivos: fijar metas 2027 y de largo plazo con IA como copiloto, y dejar lista la cascada a áreas y equipos.">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/taller.css">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js"}}</script>
+</head>
+<body>
+
+<header class="topbar">
+  <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false" id="menu-btn"><i data-lucide="menu" class="li"></i></button>
+  <span class="tb-title" id="tb-title">Metas que se cumplen</span>
+  <button class="tb-ficha ficha-open" aria-label="Ficha de planeación" title="Ficha de planeación"><i data-lucide="clipboard-list" class="li"></i></button>
+</header>
+<div class="scrim" id="scrim"></div>
+
+<aside class="sidebar">
+  <div class="brand"><img class="mono-img" src="assets/brand/monogram-white.png" alt="Distilled Innovation"><div><b>Metas que se cumplen</b><small>Taller · Distilled Innovation</small></div></div>
+  <div class="progress"><div class="track"><div class="fill" id="pfill"></div></div><span id="ptext">0 de 6 bloques completados</span></div>
+  <button class="side-ficha ficha-open" id="ficha-side"><i data-lucide="clipboard-list" class="li"></i><span>Ficha de planeación</span></button>
+  <nav id="nav">
+    <a href="#inicio"><span class="n"><i data-lucide="house" class="li"></i></span>Inicio</a>
+    <div class="sep"><i class="sd" style="--c:#00FFCC"></i>Preparar</div>
+    <a href="#b0" data-mod="b0"><span class="n">0</span>Apertura y agenda</a>
+    <a href="#b1" data-mod="b1"><span class="n">1</span>Punto de partida</a>
+    <div class="sep"><i class="sd" style="--c:#469DE6"></i>Definir</div>
+    <a href="#b2" data-mod="b2"><span class="n">2</span>Metas 2027</a>
+    <a href="#b3" data-mod="b3"><span class="n">3</span>Ruta al largo plazo</a>
+    <div class="sep"><i class="sd" style="--c:#FECB28"></i>Desplegar</div>
+    <a href="#b4" data-mod="b4"><span class="n">4</span>Cascada a áreas y equipos</a>
+    <a href="#b5" data-mod="b5"><span class="n">5</span>Documento de metas y cierre</a>
+    <div class="sep"><i class="sd" style="--c:#BCF8FF"></i>Consultar</div>
+    <a href="#fundamentos"><span class="n"><i data-lucide="book-open" class="li"></i></span>Fundamentos y casos</a>
+    <a href="#kit"><span class="n"><i data-lucide="wrench" class="li"></i></span>Caja de herramientas</a>
+  </nav>
+  <div class="foot">distilledinnovation.co</div>
+</aside>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="inicio">
+  <canvas id="scene-hero"></canvas>
+  <div class="logo"><img src="assets/brand/logo-white.png" alt="Distilled Innovation®"></div>
+  <div class="content">
+    <span class="eyebrow">Taller presencial · Equipo directivo · 3 a 4 horas</span>
+    <h1><span class="underline">Metas que</span><br><span class="mint">se cumplen</span></h1>
+    <p>Un taller para fijar las metas <b>2027</b> y la ruta al <b>largo plazo</b> en cinco objetivos estratégicos, sumar dos verticales distintas en una sola meta corporativa y dejar lista la cascada a áreas y equipos. Con la IA como copiloto en cada paso: no para decidir por ustedes, sino para pensar mejor, más rápido y con los números a la vista.</p>
+    <div class="cta">
+      <a class="btn yellow" href="#b0">Empezar el taller →</a>
+      <a class="btn ghost" href="#b2">Ir a las metas 2027</a>
+    </div>
+    <div class="stats">
+      <div><b>5</b><span>objetivos estratégicos</span></div>
+      <div><b>6</b><span>bloques de trabajo</span></div>
+      <div><b id="nprompts">31</b><span>prompts y agentes</span></div>
+      <div><b>6</b><span>herramientas en vivo</span></div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" height="90" width="100%"><path d="M0 60 C360 0 720 120 1440 40 V120 H0Z" fill="#BCF8FF" opacity=".35"/><path d="M0 80 C400 30 900 120 1440 70 V120 H0Z" fill="#fff"/></svg>
+</header>
+
+<!-- ================= B0 ================= -->
+<section class="mod" id="b0" data-mod="b0">
+<div class="wrap">
+  <span class="eyebrow">Bloque 0 · 15 minutos</span>
+  <h2>Apertura: qué vamos a <span class="oval">lograr hoy</span></h2>
+  <p class="lead">Salimos con tres cosas: las metas 2027 de los cinco objetivos, la ruta año a año hasta el horizonte de largo plazo y el sistema para que cada área y equipo fije sus propias metas después. La IA nos acompaña en cada bloque.</p>
+
+  <div class="goals3">
+    <div class="g3c" style="--c:#00FFCC"><span>1</span><h4>Metas 2027</h4><p>Para los cinco objetivos: numéricas donde hay indicador, hitos verificables donde no.</p></div>
+    <div class="g3c" style="--c:#469DE6"><span>2</span><h4>Ruta al largo plazo</h4><p>Metas al horizonte y su reparto entre 2028 y 2031 con una lógica que no es una línea recta.</p></div>
+    <div class="g3c" style="--c:#FECB28"><span>3</span><h4>Sistema de cascada</h4><p>Cómo cada vertical, área y equipo fija sus metas y OKR para que, si cumplen, se cumpla lo corporativo.</p></div>
+  </div>
+
+  <h3 style="margin-top:44px">Agenda</h3>
+  <div class="agenda" id="agenda"></div>
+  <p class="muted" style="font-size:13px">Tiempos de referencia: 3 h 05 min de trabajo y un descanso de 15 minutos, 3 h 20 min en total. El facilitador puede ajustar los bloques; cada ejercicio tiene su temporizador.</p>
+
+  <h3 style="margin-top:44px">La IA en este taller: copiloto, no piloto</h3>
+  <div class="grid g3">
+    <div class="card"><div class="ic"><i data-lucide="calculator" class="li"></i></div><h4>Hace los cálculos visibles</h4><p>Consolida verticales, prueba combinaciones y reparte metas por año mostrando cada paso.</p></div>
+    <div class="card"><div class="ic"><i data-lucide="swords" class="li"></i></div><h4>Cuestiona las metas</h4><p>Pre-mortem, abogado del diablo y prueba de coherencia entre los cinco objetivos antes de cerrar.</p></div>
+    <div class="card"><div class="ic"><i data-lucide="copy" class="li"></i></div><h4>Se vuelve repetible</h4><p>Los mismos prompts y un agente quedan listos para que cada área repita el ejercicio con su equipo.</p></div>
+  </div>
+
+  <h3 style="margin-top:44px">Funciona con la herramienta que ya usan</h3>
+  <div class="tools-ai">
+    <div class="tai"><h4><i data-lucide="square-stack" class="li h"></i>Microsoft Copilot</h4><ul><li>Usa Copilot con tu <b>cuenta de trabajo</b>, que es la que protege los datos de la empresa.</li><li>Puedes adjuntar el Excel o el documento y pegar el prompt debajo.</li><li>El agente de metas por área se crea en <b>Crear agente</b>, si tu licencia lo incluye.</li></ul></div>
+    <div class="tai"><h4><i data-lucide="message-square" class="li h"></i>ChatGPT</h4><ul><li>Usa la versión empresarial o de equipo si la organización la tiene.</li><li>Crea un <b>Proyecto</b> con la ficha de planeación como archivo.</li><li>El agente se crea como un GPT con las instrucciones del kit.</li></ul></div>
+    <div class="tai"><h4><i data-lucide="sparkles" class="li h"></i>Claude</h4><ul><li>Crea un <b>Proyecto</b> y pega la ficha en el conocimiento del proyecto.</li><li>Pide tablas y cálculos; Claude puede analizar archivos de Excel.</li><li>El agente se usa como instrucciones del proyecto.</li></ul></div>
+  </div>
+
+  <h3 style="margin-top:36px">Tres reglas para todo el taller</h3>
+  <div class="grid g3">
+    <div class="card teal"><h4>Solo con nuestros datos</h4><small style="color:#cfe7ec">Si falta un dato, la IA pregunta o lo marca como supuesto. Ninguna cifra inventada llega al documento.</small></div>
+    <div class="card teal"><h4>El cálculo a la vista</h4><small style="color:#cfe7ec">Cada número propuesto se verifica: fórmula, insumos y resultado. Si no se puede verificar, no se usa.</small></div>
+    <div class="card teal"><h4>La IA propone, el comité decide</h4><small style="color:#cfe7ec">Las metas son un compromiso del equipo directivo. La IA amplía opciones y señala riesgos.</small></div>
+  </div>
+
+  <h3 style="margin-top:44px">Primer ejercicio: la ficha de planeación</h3>
+  <p>Es el contexto que la IA necesita para ayudarnos bien: verticales, objetivos, metas ya definidas, frentes estratégicos, línea base y estado del mapa de procesos. Constrúyanla con el primer prompt y guárdenla en <b>"Ficha de planeación"</b>: el taller la inserta sola en cada prompt que la pide. Se guarda solo en este navegador.</p>
+  <div class="kit"><div class="prompts" data-ids="ficha-planeacion,reglas-ia-taller,demo-contexto,copiloto-planeacion"></div>
+  <div class="acts-row"><button class="btn primary sm" data-timer="10">Empezar 10 minutos</button><button class="btn line sm ficha-open">Abrir la ficha de planeación</button></div></div>
+
+  <div class="complete"><button class="btn primary mark" data-mod="b0">Marcar bloque como completado ✓</button></div>
+</div>
+</section>
+
+<!-- ================= B1 ================= -->
+<section class="mod dark" id="b1" data-mod="b1">
+<div class="wrap">
+  <span class="eyebrow">Bloque 1 · 20 minutos</span>
+  <h2>Punto de partida: <span class="mint">dos negocios, una meta</span></h2>
+  <p class="lead" style="color:#cfe7ec">No empezamos de cero: las verticales ya definieron sus frentes estratégicos 2027, con renuncias incluidas, y las áreas están revisando su misión e indicadores en el mapa de procesos. Este bloque ordena lo que existe antes de fijar cifras.</p>
+
+  <div class="stage tall" id="stage-suma">
+    <canvas id="scene-suma"></canvas>
+    <div class="hud"><b>Visualización 3D</b><div style="font-size:14px;margin-top:4px">Cada vertical aporta a los cinco objetivos; la meta corporativa es su consolidación</div></div>
+    <div class="ctrls" id="suma-ctrls"></div>
+    <div class="panel" id="suma-panel"></div>
+  </div>
+
+  <h3 style="margin-top:40px">Los cinco objetivos y cómo se miden</h3>
+  <div class="obj5" id="obj5"></div>
+  <div class="callout y" style="color:var(--ink)"><b>Por validar en la sesión:</b> si "Enfoque de largo plazo" es un objetivo con meta propia o el requisito de que todas las áreas fijen hitos 2027 y de largo plazo en los cinco frentes. El taller funciona con cualquiera de las dos lecturas: el nombre de cada objetivo se puede editar en la ficha.</div>
+
+  <h3 style="margin-top:40px">Lo que traemos a la mesa</h3>
+  <div class="grid g2">
+    <div class="card"><div class="ic"><i data-lucide="flag" class="li"></i></div><h4>Frentes estratégicos 2027</h4><p>Cada vertical ya hizo búsqueda de oportunidades, vigilancia estratégica y definición de frentes, incluidas las renuncias. Las metas deben poder explicarse desde esos frentes.</p></div>
+    <div class="card"><div class="ic"><i data-lucide="workflow" class="li"></i></div><h4>Mapa de procesos</h4><p>Cada área revisa su misión y pregunta "¿cómo me quieren medir?". Esos indicadores son la base de la cascada del bloque 4.</p></div>
+    <div class="card"><div class="ic"><i data-lucide="chart-line" class="li"></i></div><h4>Línea base 2026</h4><p>Ventas y utilidad operacional por vertical, indicadores de caja y avance de los hitos de 2026. Lo que no esté, se marca como provisional.</p></div>
+    <div class="card"><div class="ic"><i data-lucide="target" class="li"></i></div><h4>Metas ya propuestas</h4><p>Rentabilidad tiene una meta inicial sobre ventas por afinar; sostenibilidad se enfoca en flujo de caja; sistemas y personas se miden con hitos.</p></div>
+  </div>
+
+  <div class="kit"><h3><i data-lucide="sparkles" class="li h"></i>Ejercicio: ordena lo que existe (15 minutos)</h3>
+  <div class="prompts" data-ids="frentes-a-objetivos,dos-verticales,insumos-faltantes,mapa-procesos-metas"></div>
+  <div class="acts-row"><button class="btn yellow sm" data-timer="15">Empezar 15 minutos</button></div></div>
+
+  <div class="complete"><button class="btn yellow mark" data-mod="b1">Marcar bloque como completado ✓</button></div>
+</div>
+</section>
+
+<!-- ================= B2 ================= -->
+<section class="mod" id="b2" data-mod="b2">
+<div class="wrap">
+  <span class="eyebrow">Bloque 2 · 60 minutos</span>
+  <h2>Metas 2027: <span class="oval">números e hitos</span></h2>
+  <p class="lead">Dos tipos de meta. Donde hay un indicador claro, la meta es un número con línea base. Donde lo que importa es que algo quede funcionando, la meta es un hito verificable. En ambos casos: si a fin de año no podemos decir sin discusión si se cumplió, no es una meta.</p>
+
+  <div class="grid g2 types2">
+    <div class="card"><span class="pill">Meta numérica</span><h4>Rentabilidad · Sostenibilidad</h4><p>Indicador, fórmula, línea base 2026, meta 2027, cómo se consolidan las verticales y dueño.</p></div>
+    <div class="card"><span class="pill y">Meta hito</span><h4>Sistemas y procesos · Personas · Largo plazo</h4><p>Qué queda funcionando, fecha, evidencia que lo comprueba y dueño único. Puede llevar un número de apoyo.</p></div>
+  </div>
+
+  <h3 style="margin-top:40px">2A · Rentabilidad: la suma de dos verticales <small class="tmin">15 min</small></h3>
+  <p>La meta corporativa se expresa como utilidad operacional sobre ventas. Como las verticales tienen tamaños y márgenes distintos, el margen consolidado es un <b>promedio ponderado por ventas</b>, menos los gastos corporativos que no se asignan a ninguna vertical. Prueben combinaciones aquí y luego pidan a la IA el puente de rentabilidad.</p>
+  <div class="tool" id="rent">
+    <span class="tag">Herramienta · Consolidador de rentabilidad</span>
+    <h3>¿Las dos verticales suman la meta?</h3>
+    <div class="row">
+      <div><label for="r-meta">Meta corporativa (% sobre ventas)</label><input type="number" step="0.1" id="r-meta" placeholder="Ej.: 5"></div>
+      <div><label for="r-corp">Gastos corporativos no asignados</label><input type="number" step="any" id="r-corp" placeholder="0"></div>
+      <div><label for="r-unit">Unidad de las cifras</label><input type="text" id="r-unit" placeholder="Ej.: millones de pesos"></div>
+    </div>
+    <div class="vt-rows" id="r-rows"></div>
+    <div class="rent-out">
+      <canvas id="r-chart" width="620" height="250"></canvas>
+      <div class="rent-sum" id="r-sum"></div>
+    </div>
+    <div class="callout" id="r-note" style="font-size:14px"></div>
+    <div class="acts-row"><button class="btn primary sm" id="r-copy">Copiar con el prompt de rentabilidad</button><button class="btn line sm" data-timer="15">Empezar 15 minutos</button></div>
+  </div>
+  <div class="prompts" data-ids="meta-rentabilidad"></div>
+
+  <h3 style="margin-top:44px">2B · Sostenibilidad: qué indicador de caja <small class="tmin">15 min</small></h3>
+  <p>La sostenibilidad del negocio se medirá por el flujo de caja. Hay varias formas de medirlo, y la elección importa porque las dos verticales son distintas y porque la meta debe poder bajar a las áreas.</p>
+  <div class="reco">
+    <div class="reco-main"><span class="pill">Recomendación de Distilled</span>
+      <h4>Indicador principal: conversión de caja operativa</h4>
+      <p class="formula">Flujo de caja operativo ÷ EBITDA</p>
+      <p>Dice qué parte de la utilidad se vuelve caja. Es comparable entre verticales de distinto tamaño, no depende de decisiones de inversión del año y se conecta directo con la meta de rentabilidad.</p>
+      <h4 style="margin-top:16px">Indicador de soporte: ciclo de conversión de efectivo</h4>
+      <p class="formula">Días de cartera + días de inventario − días de proveedores</p>
+      <p>Es el que baja a las áreas: cada componente tiene un dueño claro.</p>
+    </div>
+    <div class="reco-alt"><h5>Alternativa</h5><p><b>Flujo de caja libre</b> (operativo menos inversiones) si la junta necesita una cifra absoluta para deuda o dividendos. Cuidado: castiga los años de inversión en sistemas.</p>
+      <h5>Quién mueve qué</h5><ul class="owners"><li><b>Cartera</b> · Comercial y crédito</li><li><b>Inventario</b> · Operaciones, compras y planeación</li><li><b>Proveedores</b> · Compras y finanzas</li><li><b>EBITDA</b> · Todas, vía la meta de rentabilidad</li></ul></div>
+  </div>
+  <div class="tool" id="caja">
+    <span class="tag">Herramienta · Ciclo de caja por vertical</span>
+    <h3>¿Dónde está la caja atrapada?</h3>
+    <p class="muted">Ingresen los días actuales y la meta de cada componente. El taller calcula el ciclo por vertical y el consolidado ponderado por ventas (las del consolidador de rentabilidad).</p>
+    <div class="ccc" id="c-grid"></div>
+    <div class="ccc-out" id="c-out"></div>
+    <div class="acts-row"><button class="btn primary sm" id="c-copy">Copiar con el prompt de palancas de caja</button></div>
+  </div>
+  <div class="prompts" data-ids="meta-caja,palancas-caja"></div>
+
+  <h3 style="margin-top:44px">2C · Hitos verificables <small class="tmin">20 min</small></h3>
+  <p>Para sistemas y procesos, personas y largo plazo. En sistemas hay candidatos identificados: el ejercicio es <b>validarlos o definirlos</b> con criterios, no inventarlos. En personas, el hito 2027 construye sobre lo logrado en 2026.</p>
+  <div class="tool" id="hito">
+    <span class="tag">Herramienta · Constructor de hitos</span>
+    <h3>Escribe el hito y mira si pasa la prueba</h3>
+    <div class="row">
+      <div><label for="h-obj">Objetivo</label><select id="h-obj"></select></div>
+      <div><label for="h-vert">Alcance</label><select id="h-vert"></select></div>
+      <div><label for="h-date">Fecha</label><input type="text" id="h-date" placeholder="Ej.: 30 de septiembre de 2027"></div>
+    </div>
+    <label for="h-txt">Hito: qué queda funcionando</label><input type="text" id="h-txt" placeholder="Ej.: Facturación de ambas verticales procesada sin intervención manual">
+    <div class="row">
+      <div><label for="h-ev">Evidencia que lo comprueba</label><input type="text" id="h-ev" placeholder="Ej.: informe del sistema con el % automático"></div>
+      <div><label for="h-own">Dueño único</label><input type="text" id="h-own" placeholder="Ej.: Gerencia de tecnología"></div>
+      <div><label for="h-num">Número de apoyo (opcional)</label><input type="text" id="h-num" placeholder="Ej.: ≥ 90 % de facturas"></div>
+    </div>
+    <div class="hchk" id="h-chk"></div>
+    <div class="acts-row"><button class="btn primary sm" id="h-add">Agregar hito</button><button class="btn line sm" id="h-copy">Copiar hitos con la prueba de calidad</button><button class="btn line sm" data-timer="20">Empezar 20 minutos</button></div>
+    <div class="hlist" id="h-list"></div>
+  </div>
+  <div class="prompts" data-ids="hitos-sistemas,hitos-personas,prueba-hito"></div>
+
+  <h3 style="margin-top:44px">2D · Prueba de estrés antes de cerrar <small class="tmin">10 min</small></h3>
+  <div class="grid g3">
+    <div class="card"><div class="ic"><i data-lucide="git-compare" class="li"></i></div><h4>Coherencia</h4><p>¿Invertir en sistemas reduce la caja del año? ¿Crecer ventas sube cartera e inventario? Las tensiones se resuelven ahora, no en junio.</p></div>
+    <div class="card"><div class="ic"><i data-lucide="skull" class="li"></i></div><h4>Pre-mortem</h4><p>Es enero de 2028 y no cumplimos. ¿Por qué? Las señales tempranas que habríamos visto en el primer trimestre.</p></div>
+    <div class="card"><div class="ic"><i data-lucide="scale" class="li"></i></div><h4>Abogado del diablo</h4><p>Para la meta con más consenso: el mejor argumento para subirla y el mejor para bajarla.</p></div>
+  </div>
+  <div class="kit"><div class="prompts" data-ids="coherencia-metas,premortem-metas,abogado-metas"></div>
+  <div class="acts-row"><button class="btn primary sm" data-timer="10">Empezar 10 minutos</button></div></div>
+
+  <div class="callout y"><b>Descanso de 15 minutos</b> al terminar este bloque.</div>
+  <div class="complete"><button class="btn primary mark" data-mod="b2">Marcar bloque como completado ✓</button></div>
+</div>
+</section>
+
+<!-- ================= B3 ================= -->
+<section class="mod dark" id="b3" data-mod="b3">
+<div class="wrap">
+  <span class="eyebrow">Bloque 3 · 45 minutos</span>
+  <h2>Ruta al largo plazo: <span class="mint">sin línea recta</span></h2>
+  <p class="lead" style="color:#cfe7ec">Repartir la meta del horizonte en partes iguales por año casi nunca refleja cómo se mueve un negocio. Las inversiones tardan en madurar, los sistemas primero cuestan y luego rinden, y algunos resultados llegan en escalones cuando se cumple un hito.</p>
+
+  <div class="stage tall" id="stage-ruta">
+    <canvas id="scene-ruta"></canvas>
+    <div class="hud"><b>Visualización 3D</b><div style="font-size:14px;margin-top:4px">Cinco formas de llegar a la misma meta</div></div>
+    <div class="ctrls" id="ruta-ctrls"></div>
+    <div class="panel" id="ruta-panel"></div>
+  </div>
+
+  <h3 style="margin-top:40px">Factores que dan forma a la ruta</h3>
+  <div class="grid g3 factors">
+    <div class="card"><div class="ic"><i data-lucide="sprout" class="li"></i></div><h4>Maduración de los frentes</h4><small>Un frente nuevo tarda en dar resultados; uno maduro rinde desde el primer año.</small></div>
+    <div class="card"><div class="ic"><i data-lucide="landmark" class="li"></i></div><h4>Inversiones y su retorno</h4><small>Años de inversión bajan caja y margen antes de subirlos.</small></div>
+    <div class="card"><div class="ic"><i data-lucide="cpu" class="li"></i></div><h4>Adopción de sistemas</h4><small>La productividad de una tecnología nueva sigue una curva J: primero cae, luego acelera.</small></div>
+    <div class="card"><div class="ic"><i data-lucide="users" class="li"></i></div><h4>Capacidad del equipo</h4><small>Talento, cultura y estructura limitan qué tan rápido se puede crecer.</small></div>
+    <div class="card"><div class="ic"><i data-lucide="waves" class="li"></i></div><h4>Ciclo de mercado</h4><small>Macroeconomía, demanda del sector y competencia en cada vertical.</small></div>
+    <div class="card"><div class="ic"><i data-lucide="link-2" class="li"></i></div><h4>Dependencias entre objetivos</h4><small>Un hito de sistemas en 2028 puede ser condición de la rentabilidad de 2029.</small></div>
+  </div>
+
+  <div class="tool" id="ruta" style="background:#fff;color:var(--ink)">
+    <span class="tag">Herramienta · Constructor de ruta</span>
+    <h3>De la meta 2027 a la meta del horizonte</h3>
+    <div class="row">
+      <div><label for="u-ind">Indicador</label><input type="text" id="u-ind" placeholder="Ej.: Utilidad operacional sobre ventas (%)"></div>
+      <div><label for="u-h">Horizonte</label><select id="u-h"><option value="2030">2030</option><option value="2031" selected>2031</option></select></div>
+    </div>
+    <div class="row">
+      <div><label for="u-base">Línea base 2026</label><input type="number" step="any" id="u-base" placeholder="Ej.: 2"></div>
+      <div><label for="u-27">Meta 2027</label><input type="number" step="any" id="u-27" placeholder="Ej.: 3"></div>
+      <div><label for="u-fin">Meta del horizonte</label><input type="number" step="any" id="u-fin" placeholder="Ej.: 7"></div>
+    </div>
+    <label>Forma de la ruta</label>
+    <div class="seg" id="u-shape"></div>
+    <div class="ruta-out"><canvas id="u-chart" width="620" height="280"></canvas><div class="ruta-tbl" id="u-tbl"></div></div>
+    <label>Factores que la explican (se incluyen en el prompt)</label>
+    <div class="checks" id="u-fac"></div>
+    <div class="acts-row"><button class="btn primary sm" id="u-copy">Copiar la ruta con el prompt</button><button class="btn line sm" id="u-save">Guardar esta ruta en el documento</button><button class="btn line sm" data-timer="20">Empezar 20 minutos</button></div>
+    <ul class="list-items" id="u-saved"></ul>
+  </div>
+  <div class="prompts" data-ids="meta-largo-plazo,ruta-no-lineal"></div>
+
+  <h3 style="margin-top:44px">Escalera de hitos por año</h3>
+  <p style="color:#cfe7ec">Para los objetivos que se miden con hitos: qué queda funcionando cada año, desde 2027 hasta el horizonte.</p>
+  <div class="tool" id="esc" style="background:#fff;color:var(--ink)">
+    <span class="tag">Herramienta · Escalera de hitos</span>
+    <div class="esc-grid" id="e-grid"></div>
+  </div>
+  <div class="kit"><div class="prompts" data-ids="escalera-hitos,dependencias-ruta,escenarios-ruta"></div>
+  <div class="acts-row"><button class="btn yellow sm" data-timer="15">Empezar 15 minutos</button></div></div>
+
+  <div class="complete"><button class="btn yellow mark" data-mod="b3">Marcar bloque como completado ✓</button></div>
+</div>
+</section>
+
+<!-- ================= B4 ================= -->
+<section class="mod" id="b4" data-mod="b4">
+<div class="wrap">
+  <span class="eyebrow">Bloque 4 · 30 minutos · Se deja planteado</span>
+  <h2>Cascada: si cada área cumple, <span class="oval">se cumple la meta</span></h2>
+  <p class="lead">Hoy dejamos el sistema diseñado y probado con un objetivo; las áreas lo completan después con su equipo. La regla de oro: ninguna meta de área se aprueba si cumplirla no mueve una meta superior.</p>
+
+  <div class="stage tall" id="stage-cascada">
+    <canvas id="scene-cascada"></canvas>
+    <div class="hud"><b>Visualización 3D</b><div style="font-size:14px;margin-top:4px">Las metas bajan; los resultados suben</div></div>
+    <div class="ctrls" id="cascada-ctrls"></div>
+    <div class="panel" id="cascada-panel"></div>
+  </div>
+
+  <h3 style="margin-top:40px">Cuatro niveles, una lógica</h3>
+  <div class="levels" id="levels"></div>
+
+  <div class="tool" id="casc">
+    <span class="tag">Herramienta · Matriz de contribución</span>
+    <h3>¿Quién mueve cada objetivo?</h3>
+    <p class="muted">Haz clic en una celda para cambiarla: vacío → <b>C</b> contribuye → <b>D</b> dueño. Cada objetivo necesita un dueño y al menos un área que contribuya. Agrega o quita áreas según el mapa de procesos.</p>
+    <div class="row"><div style="grid-column:1/-1"><label for="k-name">Área o proceso</label><input type="text" id="k-name" placeholder="Ej.: Planeación de la demanda"></div></div>
+    <div class="acts-row"><button class="btn primary sm" id="k-add">Agregar área</button><button class="btn line sm" id="k-copy">Copiar la matriz con la prueba de suficiencia</button><button class="btn line sm" id="k-reset">Restaurar ejemplo</button></div>
+    <div class="tblwrap"><table class="tbl kmat" id="k-tbl"></table></div>
+    <div class="ksum" id="k-sum"></div>
+  </div>
+  <div class="prompts" data-ids="prueba-suficiencia,cascada-vertical"></div>
+
+  <h3 style="margin-top:44px">OKR por área: el formato</h3>
+  <div class="okr">
+    <div class="okr-o"><span class="pill y">Objetivo</span><p>Cualitativo y conectado a una meta corporativa. <i>Ej.: "Liberar la caja atrapada en la operación".</i></p></div>
+    <div class="okr-kr"><span class="pill">Resultados clave (2 a 4)</span><ul><li>Número, línea base, meta y fecha. Miden resultado, no actividad.</li><li>Se marcan como <b>comprometidos</b> (deben cumplirse) o <b>aspiracionales</b> (esperamos acercarnos).</li><li>Prueba: si se cumplen, ¿se nota en la meta corporativa?</li></ul></div>
+    <div class="okr-l"><span class="pill m">Vínculo</span><p>Objetivo corporativo, meta de la vertical e indicador del mapa de procesos al que aporta.</p></div>
+  </div>
+  <div class="callout"><b>Conexión con el mapa de procesos:</b> los indicadores de proceso responden "¿cómo me quieren medir?" y se mantienen todo el año. Los OKR responden "¿qué tengo que mover este año para que se cumpla la meta?". Un buen OKR suele mover uno o dos indicadores de proceso.</div>
+
+  <div class="kit"><h3><i data-lucide="bot" class="li h"></i>Para que cada área repita el ejercicio</h3>
+  <div class="prompts" data-ids="agente-metas-area,okr-area,revisar-okr,ritmo-seguimiento"></div>
+  <p>Plantillas: <a href="#" data-gh="plantillas/05-okr-por-area.md">OKR por área</a> · <a href="#" data-gh="plantillas/06-cascada-y-mapa-de-procesos.md">Cascada y mapa de procesos</a> · Herramienta: <a href="herramientas/tablero-cascada-metas.xlsx" download>Tablero de cascada (Excel)</a></p>
+  <div class="acts-row"><button class="btn primary sm" data-timer="10">Empezar 10 minutos</button></div></div>
+
+  <div class="complete"><button class="btn primary mark" data-mod="b4">Marcar bloque como completado ✓</button></div>
+</div>
+</section>
+
+<!-- ================= B5 ================= -->
+<section class="mod dark" id="b5" data-mod="b5">
+<div class="wrap">
+  <img class="m8-logo" src="assets/brand/logo-white.png" alt="Distilled Innovation®">
+  <span class="eyebrow">Bloque 5 · 15 minutos</span>
+  <h2>Documento de metas y <span class="mint">siguientes pasos</span></h2>
+  <p class="lead" style="color:#cfe7ec">El taller compila todo lo que trabajaron en un borrador del documento de metas. La IA lo pule; el comité lo aprueba. Antes de salir, cada compromiso tiene un responsable y una fecha.</p>
+
+  <div class="tool" id="doc" style="background:#fff;color:var(--ink)">
+    <span class="tag">Herramienta · Documento de metas</span>
+    <h3>Compromisos del taller</h3>
+    <div class="cm-grid" id="cm-grid"></div>
+    <div class="acts-row"><button class="btn line sm" id="cm-add">Agregar compromiso</button></div>
+    <h3 style="margin-top:22px">Borrador del documento</h3>
+    <pre class="out doc-out" id="doc-out"></pre>
+    <div class="acts-row"><button class="btn primary sm" id="doc-copy">Copiar el borrador</button><button class="btn line sm" id="doc-ai">Copiar con el prompt para redactarlo</button><button class="btn line sm" id="doc-print">Imprimir o guardar PDF</button></div>
+  </div>
+  <div class="kit"><div class="prompts" data-ids="documento-metas,comunicar-metas,siguientes-pasos"></div></div>
+
+  <h3 style="margin-top:46px">Distilled Innovation acompaña el despliegue</h3>
+  <p style="color:#cfe7ec">Fijar metas es el comienzo. Lo que hace que se cumplan es la cascada, el ritmo de seguimiento y equipos que usan bien sus herramientas.</p>
+  <div class="grid g3" style="margin-top:20px">
+    <div class="svc"><span class="lvl">Áreas y procesos</span><h4>Cascada y OKR</h4><p style="font-size:14px">Sesiones con cada área para fijar metas y OKR conectados al mapa de procesos, con el agente de metas por área.</p></div>
+    <div class="svc"><span class="lvl">Equipo directivo</span><h4>Ritmo de seguimiento</h4><p style="font-size:14px">Tablero, revisiones trimestrales y criterios para ajustar metas sin perder el norte.</p></div>
+    <div class="svc"><span class="lvl">Organización</span><h4>IA en la planeación</h4><p style="font-size:14px">Agentes y prompts propios para planear, hacer seguimiento y preparar comités con la herramienta que ya usan.</p></div>
+  </div>
+  <div class="card" style="margin-top:30px;border:2px solid var(--yellow);display:flex;gap:22px;align-items:center;flex-wrap:wrap">
+    <div style="flex:1;min-width:260px"><h3 style="margin:0 0 6px">¿Seguimos con la cascada?</h3><p style="margin:0" class="muted">Conversemos sobre las sesiones con áreas y el tablero de seguimiento.</p></div>
+    <a class="btn yellow" href="mailto:contacto@distilledinnovation.co?subject=Taller%20de%20metas">Escribir a Distilled</a>
+    <a class="btn ghost" href="https://distilledinnovation.co" target="_blank" rel="noopener">distilledinnovation.co</a>
+  </div>
+
+  <div class="complete"><button class="btn yellow mark" data-mod="b5">Marcar bloque como completado ✓</button></div>
+</div>
+</section>
+
+<!-- ================= FUNDAMENTOS ================= -->
+<section class="mod tint" id="fundamentos">
+<div class="wrap">
+  <span class="eyebrow">Fundamentos y casos</span>
+  <h2>En qué se apoya <span class="oval">el método</span></h2>
+  <p class="lead">Pocas referencias, elegidas porque sustentan una decisión concreta del taller. Cada una dice qué se hizo, qué práctica respalda y su fuente.</p>
+  <div id="case-groups"></div>
+  <p class="muted" style="font-size:13px;margin-top:30px">Fuentes enlazadas en cada caso. Revisado en diciembre de 2026.</p>
+</div>
+</section>
+
+<!-- ================= KIT ================= -->
+<section class="mod" id="kit">
+<div class="wrap">
+  <span class="eyebrow">Caja de herramientas</span>
+  <h2>Todo el kit en un solo lugar</h2>
+  <p class="lead">Busca cualquier prompt o agente y descarga las plantillas. Todo funciona con Copilot, ChatGPT, Claude o Gemini.</p>
+  <h3 style="margin-top:30px"><i data-lucide="file-text" class="li h"></i>Plantillas y herramientas</h3>
+  <div class="grid g3 files" id="kit-files"></div>
+  <h3 style="margin-top:40px"><i data-lucide="hard-drive-download" class="li h"></i>Guardar o trasladar el trabajo de la sesión</h3>
+  <p>Todo lo que escriben en el taller se guarda solo en este navegador. Para pasarlo a otro computador, exporten la sesión y luego impórtenla allá.</p>
+  <div class="acts-row"><button class="btn primary sm" id="ses-export">Exportar sesión (.json)</button><label class="btn line sm" for="ses-import">Importar sesión</label><input type="file" id="ses-import" accept=".json,application/json" hidden><button class="btn line sm" id="ses-clear">Borrar todo</button></div>
+  <h3 style="margin-top:40px"><i data-lucide="message-square" class="li h"></i>Sistema de prompts</h3>
+  <input class="search" id="kit-search" placeholder="Buscar prompts y agentes… (ej.: caja, hito, OKR)">
+  <div class="filters" id="kit-filters"></div>
+  <div id="kit-list"></div>
+</div>
+</section>
+
+<footer class="site">
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap">
+    <div><img class="foot-logo" src="assets/brand/logo-white.png" alt="Distilled Innovation®"><br>Tus aliados estratégicos para el crecimiento sostenible de tus negocios.<br>Fuentes: Doerr (2018), <i>Measure What Matters</i>; Google, guía de OKR; Brynjolfsson, Rock y Syverson (2021); Dell'Acqua y otros (HBS, 2023).</div>
+    <div><a href="https://distilledinnovation.co">distilledinnovation.co</a> · <a href="#" data-gh="">GitHub</a></div>
+  </div>
+</footer>
+</main>
+
+<div class="drawer" id="drawer">
+  <header><b>Ficha de planeación</b><button id="drawer-x" aria-label="Cerrar">×</button></header>
+  <div class="in">
+    <p style="font-size:14px">Pega aquí la ficha (o constrúyela con el primer prompt del bloque 0). Se guarda solo en este navegador y se inserta automáticamente al copiar los prompts que la piden.</p>
+    <textarea id="ficha-txt"></textarea>
+    <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><button class="btn primary sm" id="ficha-save">Guardar</button><button class="btn line sm" id="ficha-tpl">Usar plantilla</button><button class="btn line sm" id="ficha-del">Borrar</button></div>
+    <h4 style="margin:22px 0 6px;color:var(--teal)">Nombres de la sesión</h4>
+    <p style="font-size:13px;margin:0 0 8px" class="muted">Se usan en las herramientas y en el documento.</p>
+    <div class="names" id="names"></div>
+    <div class="callout y" style="font-size:13px">Usen la herramienta de IA aprobada por la empresa, con la cuenta de trabajo. No incluyan datos personales.</div>
+  </div>
+</div>
+<div class="timer" id="timer" hidden><span id="timer-t">10:00</span><button id="timer-x" aria-label="Detener temporizador"><i data-lucide="x" class="li"></i></button></div>
+<div class="toast" id="toast"></div>
+
+<script src="assets/prompts.js"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script src="assets/casos.js"></script>
+<script src="assets/app.js"></script>
+<script type="module" src="assets/scenes.js"></script>
+</body>
+</html>
