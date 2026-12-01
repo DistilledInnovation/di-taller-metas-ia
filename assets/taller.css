@@ -179,3 +179,55 @@ b.ok{color:#08705d!important} b.bad{color:#b3261e!important}
 @media (max-width:1180px){#stage-ruta .ctrls{top:72px;left:18px;right:18px;justify-content:flex-start}}
 @media (max-width:700px){#stage-ruta .ctrls{top:44px}}
 @media (max-width:700px){.stage .lbl.big-lbl{font-size:17px}}
+
+/* ---------- Rejillas según el número de tarjetas ----------
+   Las columnas dependen de cuántas tarjetas hay y del ancho disponible,
+   para que nunca quede una tarjeta sola en la última fila. */
+.wrap{container-type:inline-size}
+.wrap > :is(.grid,.goals3,.tools-ai,.obj5):has(> :nth-child(3):last-child){grid-template-columns:1fr}
+.wrap > :is(.grid,.goals3,.tools-ai,.obj5):has(> :nth-child(4):last-child){grid-template-columns:1fr}
+.wrap > :is(.grid,.goals3,.tools-ai,.obj5):has(> :nth-child(5):last-child){grid-template-columns:1fr}
+.wrap > :is(.grid,.goals3,.tools-ai,.obj5):has(> :nth-child(6):last-child){grid-template-columns:1fr}
+.wrap > .grid:has(> :nth-child(9):last-child){grid-template-columns:1fr}
+@container (min-width:540px){
+  .wrap > :is(.grid,.goals3,.tools-ai,.obj5):has(> :nth-child(4):last-child),
+  .wrap > :is(.grid,.goals3,.tools-ai,.obj5):has(> :nth-child(6):last-child){grid-template-columns:repeat(2,1fr)}
+}
+@container (min-width:600px){
+  .wrap > :is(.grid,.goals3,.tools-ai,.obj5):has(> :nth-child(3):last-child),
+  .wrap > .grid:has(> :nth-child(9):last-child){grid-template-columns:repeat(3,1fr)}
+  /* 5 tarjetas: 3 + 2, la segunda fila centrada */
+  .wrap > :is(.grid,.obj5):has(> :nth-child(5):last-child){grid-template-columns:repeat(6,1fr)}
+  .wrap > :is(.grid,.obj5):has(> :nth-child(5):last-child) > *{grid-column:span 2}
+  .wrap > :is(.grid,.obj5):has(> :nth-child(5):last-child) > :nth-child(4){grid-column:2 / span 2}
+}
+@container (min-width:760px){
+  .wrap > :is(.grid,.goals3,.tools-ai,.obj5):has(> :nth-child(6):last-child){grid-template-columns:repeat(3,1fr)}
+}
+@container (min-width:880px){
+  .wrap > :is(.grid,.goals3,.tools-ai,.obj5):has(> :nth-child(4):last-child){grid-template-columns:repeat(4,1fr)}
+}
+@container (min-width:940px){
+  .wrap > :is(.grid,.obj5):has(> :nth-child(5):last-child){grid-template-columns:repeat(5,1fr)}
+  .wrap > :is(.grid,.obj5):has(> :nth-child(5):last-child) > *,
+  .wrap > :is(.grid,.obj5):has(> :nth-child(5):last-child) > :nth-child(4){grid-column:auto}
+  .obj5 .o5{padding:16px 15px}
+  .obj5 .o5 p{font-size:13px}
+}
+/* Tarjetas con el icono al lado del título (filas de 4) */
+.cards-inline .card{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;padding:20px}
+.cards-inline .card .ic{width:40px;height:40px;margin:0}
+.cards-inline .card h4{margin:0;font-size:1rem}
+.cards-inline .card p{grid-column:1 / -1;margin:12px 0 0;font-size:14px}
+/* En tres columnas angostas, el número va sobre el título */
+@container (min-width:600px) and (max-width:900px){
+  .goals3 .g3c{padding:20px}
+  .goals3 .g3c span{position:static;margin-bottom:12px}
+}
+/* Alinear título, etiqueta y texto entre tarjetas de la misma fila */
+.obj5{row-gap:14px}
+.obj5 .o5{display:grid;grid-template-rows:subgrid;grid-row:span 5;row-gap:4px;align-content:start}
+.obj5 .o5 h4{align-self:start}
+.obj5 .o5-t{justify-self:start;align-self:start}
+.cards-inline .card{grid-template-rows:subgrid;grid-row:span 2;row-gap:12px}
+.cards-inline .card p{margin:0}
