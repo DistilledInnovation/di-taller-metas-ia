@@ -3,7 +3,7 @@ window.DI_PROMPTS = {
   "tipo": "prompt",
   "titulo": "Construye la ficha de planeación",
   "nota": "Primer ejercicio del taller. 10 minutos. Pega lo que ya existe: frentes estratégicos, renuncias, cifras de base. Sin datos personales.",
-  "texto": "Vamos a fijar metas corporativas para 2027 y para el horizonte de largo plazo. Antes de proponer nada, ayúdame a construir una FICHA DE PLANEACIÓN que usaremos como contexto en todo el taller.\n\nEsto es lo que tengo (puede estar desordenado):\n[PEGA AQUÍ NOTAS, FRENTES ESTRATÉGICOS, RENUNCIAS, CIFRAS DE BASE Y ESTADO DEL MAPA DE PROCESOS]\n\nOrganízalo en este formato y marca con \"POR CONFIRMAR\" todo lo que no esté en mi información. No inventes cifras ni nombres.\n\nFICHA DE PLANEACIÓN\n1. Empresa y verticales (qué hace cada una, peso aproximado en ventas)\n2. Objetivos estratégicos corporativos (nombre, cómo se mide hoy, tipo: número o hito)\n3. Metas ya definidas o propuestas (con su estado: firme / por afinar)\n4. Frentes estratégicos 2027 por vertical (incluye renuncias)\n5. Línea base 2026 disponible (indicador, valor, fuente)\n6. Horizonte de largo plazo (año) y aspiración, si existe\n7. Estado del mapa de procesos (áreas, misión, indicadores)\n8. Restricciones conocidas (caja, inversión, capacidad, regulación)\n9. Preguntas abiertas que debemos resolver hoy\n\nAl final, dime las 5 preguntas más importantes que faltan para fijar metas con criterio.",
+  "texto": "Vamos a acordar una MEGA (Meta Grande y Ambiciosa) al 2030 y los hitos de finales de 2027 en cinco pilares: rentabilidad, sostenibilidad, sistemas y procesos, personas y enfoque de largo plazo. Antes de proponer nada, ayúdame a construir una FICHA DE PLANEACIÓN que usaremos como contexto en todo el taller.\n\nEsto es lo que tengo (puede estar desordenado):\n[PEGA AQUÍ NOTAS, FRENTES ESTRATÉGICOS, RENUNCIAS, CIFRAS DE BASE, RESULTADOS DEL TALLER DE RIESGOS Y ESTADO DEL MAPA DE PROCESOS]\n\nOrganízalo en este formato y marca con \"POR CONFIRMAR\" todo lo que no esté en mi información. No inventes cifras ni nombres.\n\nFICHA DE PLANEACIÓN\n1. Empresa y verticales (qué hace cada una, peso aproximado en ventas)\n2. Objetivos estratégicos corporativos (nombre, cómo se mide hoy, tipo: número o hito)\n3. Metas ya definidas o propuestas (con su estado: firme / por afinar)\n4. Frentes estratégicos 2027 por vertical (incluye renuncias)\n5. Línea base 2026 disponible (indicador, valor, fuente)\n6. Horizonte de largo plazo (año) y MEGA o aspiración, si existe\n7. Estado del mapa de procesos (áreas, misión, indicadores)\n8. Riesgos estratégicos priorizados y su pilar\n9. Restricciones conocidas (caja, inversión, capacidad, regulación)\n10. Preguntas abiertas que debemos resolver hoy\n\nAl final, dime las 5 preguntas más importantes que faltan para fijar metas con criterio.",
   "archivo": "prompts/00-apertura.md",
   "modulo": "00-apertura"
  },
@@ -63,188 +63,252 @@ window.DI_PROMPTS = {
   "archivo": "prompts/01-punto-de-partida.md",
   "modulo": "01-punto-de-partida"
  },
- "meta-rentabilidad": {
+ "leer-riesgos": {
   "tipo": "prompt",
-  "titulo": "Afina la meta de rentabilidad por vertical",
-  "nota": "Usa el resultado del consolidador del taller. 10 minutos.",
-  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nMeta corporativa propuesta: utilidad operacional (operating income) de [X] % sobre ventas en 2027.\nDatos por vertical (ventas proyectadas 2027 y margen operacional esperado):\n[PEGA AQUÍ LA TABLA DEL CONSOLIDADOR]\n\n1. Verifica la consolidación: margen consolidado = (suma de utilidad operacional de cada vertical − gastos corporativos no asignados) ÷ ventas totales. Muestra el cálculo.\n2. ¿Qué margen necesitaría cada vertical para llegar a la meta si la otra se queda en su valor actual? Muestra las dos combinaciones.\n3. Propón un puente de rentabilidad: cuánto debería venir de precio, volumen, mezcla, costo y gasto. Marca como SUPUESTO toda cifra que no esté en mis datos.\n4. Dame el argumento más fuerte para subir la meta y el más fuerte para bajarla.",
-  "archivo": "prompts/02-metas-2027.md",
-  "modulo": "02-metas-2027"
+  "titulo": "Qué nos dice el mapa de riesgos sobre nuestras metas",
+  "nota": "Para abrir la conversación del bloque. 10 minutos.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nResultados de nuestro taller de riesgos estratégicos:\n[RESUMEN DEL TALLER DE RIESGOS]\n\nVamos a fijar hitos 2027 y una MEGA 2030 en cinco pilares: rentabilidad, sostenibilidad, sistemas y procesos, personas y enfoque de largo plazo.\n\n1. Resume en cinco frases lo que este mapa dice sobre dónde somos vulnerables, sin repetir la lista.\n2. Señala tres tensiones o preguntas que el equipo de gerentes debería discutir antes de fijar metas (por ejemplo, pilares con riesgos altos que no quedaron priorizados).\n3. Para cada pilar, di qué riesgo debería verse reflejado en un hito 2027 y por qué.\n4. Usa solo la información del resumen. Si algo no se puede concluir con estos datos, dilo.",
+  "archivo": "prompts/02-riesgos.md",
+  "modulo": "02-riesgos"
  },
- "meta-caja": {
+ "riesgos-muy-altos": {
   "tipo": "prompt",
-  "titulo": "Elige el indicador de caja y su meta",
-  "nota": "Sostenibilidad del negocio medida por flujo de caja.",
-  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nQueremos medir la sostenibilidad del negocio en 2027 con un indicador de flujo de caja. Opciones:\nA. Conversión de caja operativa = flujo de caja operativo ÷ EBITDA.\nB. Flujo de caja libre = flujo de caja operativo − inversiones (capex).\nC. Ciclo de conversión de efectivo (días) = días de cartera + días de inventario − días de proveedores.\n\nDatos disponibles: [PEGA AQUÍ LÍNEA BASE DE CAJA, CARTERA, INVENTARIO, PROVEEDORES Y CAPEX, SI LOS TIENES]\n\n1. Compara las tres opciones para una empresa con dos verticales distintas: comparabilidad entre verticales, sensibilidad a decisiones de inversión, facilidad de bajar a las áreas.\n2. Recomienda un indicador principal y uno operativo de soporte, con la razón.\n3. Propón cómo fijar la meta 2027 con los datos que tengo (y qué falta si no alcanza).\n4. Muestra qué áreas mueven cada componente (por ejemplo: cartera → comercial y crédito; inventario → operaciones y compras; proveedores → compras y finanzas).",
-  "archivo": "prompts/02-metas-2027.md",
-  "modulo": "02-metas-2027"
+  "titulo": "Los dos riesgos muy altos que no quedaron priorizados",
+  "nota": "Conversación clave: los dos riesgos de mayor magnitud están en Enfoque de largo plazo.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nResultados de nuestro taller de riesgos estratégicos:\n[RESUMEN DEL TALLER DE RIESGOS]\n\nLos dos riesgos calificados como MUY ALTOS son \"1 Implementar estrategia\" y \"2 Innovación y desarrollo\". Ambos pertenecen al pilar Enfoque de largo plazo y ninguno quedó entre los 8 priorizados por Presidencia.\n\n1. Plantea tres explicaciones posibles de por qué no se priorizaron (por ejemplo: se gestionan por otra vía, se consideran parte del trabajo de la gerencia, o falta un dueño claro). No asumas cuál es la correcta.\n2. Formula las preguntas que el equipo debe responder para decidir quién los gestiona y cómo.\n3. Explica cómo una MEGA 2030 con hitos verificables por año puede funcionar como control del riesgo \"Implementar estrategia\".\n4. Propón un hito 2027 para cada uno de los dos riesgos, con evidencia y dueño único.",
+  "archivo": "prompts/02-riesgos.md",
+  "modulo": "02-riesgos"
  },
- "palancas-caja": {
+ "riesgo-a-hito": {
   "tipo": "prompt",
-  "titulo": "Palancas del ciclo de caja por vertical",
-  "nota": "Para pasar de la meta de caja a acciones.",
-  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nCiclo de conversión de efectivo actual por vertical (días de cartera, inventario y proveedores):\n[PEGA AQUÍ LOS DÍAS POR VERTICAL]\n\n1. Calcula el ciclo por vertical y el consolidado ponderado por ventas.\n2. Para cada componente, propón 2 palancas concretas y el área dueña.\n3. Estima el efecto en caja de reducir 5 días cada componente (muestra la fórmula: ventas o costo diario × días).\n4. Señala las palancas que podrían dañar otro objetivo (por ejemplo, apretar proveedores o cortar inventario y perder ventas).",
-  "archivo": "prompts/02-metas-2027.md",
-  "modulo": "02-metas-2027"
+  "titulo": "Convierte un riesgo priorizado en un hito o meta 2027",
+  "nota": "Para cada uno de los 8 riesgos priorizados. El mapa de riesgos del sitio lo copia con el riesgo elegido.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nRiesgo elegido:\n[PEGA AQUÍ EL RIESGO]\n\n1. Explica qué tendría que ser verdad a finales de 2027 para que este riesgo pese menos (probabilidad o impacto más bajos, o un control más fuerte).\n2. Propón 2 opciones de hito 2027 verificable: qué queda funcionando, fecha, evidencia y dueño único.\n3. Propón un indicador de alerta temprana que el jefe responsable pueda revisar cada mes.\n4. Di en qué pilar de la MEGA 2030 impacta y cómo.\nNo inventes cifras: si un hito necesita un número que no tengo, déjalo como [DATO POR CONFIRMAR].",
+  "archivo": "prompts/02-riesgos.md",
+  "modulo": "02-riesgos"
  },
- "hitos-sistemas": {
+ "plan-tratamiento": {
   "tipo": "prompt",
-  "titulo": "Valida o define los hitos de sistemas y procesos",
-  "nota": "Para metas que no son un número sino sistemas automáticos establecidos.",
-  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nCandidatos a \"sistemas automáticos\" que tenemos identificados (si no hay, déjalo vacío):\n[PEGA AQUÍ LA LISTA DE SISTEMAS O PROCESOS CANDIDATOS]\n\n1. Evalúa cada candidato con estos criterios (1 a 5): impacto en rentabilidad o caja, número de áreas que beneficia, dependencia de personas clave hoy, factibilidad en 12 meses, riesgo de implementación.\n2. Recomienda 1 o 2 hitos para 2027. Redáctalos como resultado verificable: qué queda funcionando, desde cuándo, cómo se comprueba y quién es el dueño.\n3. Propón, si aplica, un número que acompañe el hito (por ejemplo, % de transacciones procesadas sin intervención manual).\n4. Si la lista está vacía, propón preguntas para identificar candidatos en cada vertical; no inventes sistemas.",
-  "archivo": "prompts/02-metas-2027.md",
-  "modulo": "02-metas-2027"
+  "titulo": "Borrador del plan de tratamiento de un riesgo",
+  "nota": "Los gerentes son dueños del riesgo: aprueban el plan y asignan recursos y responsables.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nRiesgo: [NÚMERO Y NOMBRE DEL RIESGO]\nLo que sabemos de él (descripción, causas, control actual):\n[PEGA AQUÍ LO QUE SABES]\n\nArma el borrador del plan de tratamiento en cuatro partes:\n1. Causa: ¿qué lo detona? Separa causas internas y externas.\n2. Control actual: ¿qué hacemos hoy y qué tan fuerte es?\n3. Control nuevo: ¿qué falta? Propón máximo tres controles, del más simple al más exigente.\n4. Plan de acción: qué, cuándo, quién y cuánto. Deja [POR DEFINIR] lo que no se pueda saber con lo que te di.\nAl final, separa qué le toca a cada nivel: gerente (aprueba y asigna recursos), jefe (diseña controles, indicadores y seguimiento mensual) y líder de proceso (aplica controles y reporta eventos y casi-eventos).",
+  "archivo": "prompts/02-riesgos.md",
+  "modulo": "02-riesgos"
  },
- "hitos-personas": {
+ "riesgos-en-okr": {
   "tipo": "prompt",
-  "titulo": "Define el hito de personas 2027",
-  "nota": "Construye sobre lo que se hizo en 2026.",
-  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nLo que hicimos en personas en 2026 y lo que sabemos hoy:\n[PEGA AQUÍ HITOS 2026, RESULTADOS DE MEDICIONES Y PLAN DE ACCIÓN, SI EXISTEN]\n\n1. Propón 3 opciones de hito 2027 que construyan sobre lo hecho (no que empiecen de cero).\n2. Para cada opción: entregable verificable, fecha, evidencia, dueño y cómo se conecta con rentabilidad, caja o sistemas.\n3. Recomienda una y explica por qué.\n4. Si no hay información de resultados de 2026, dime qué debo traer para decidir.",
-  "archivo": "prompts/02-metas-2027.md",
-  "modulo": "02-metas-2027"
+  "titulo": "Lleva los riesgos de mi área a mis OKR",
+  "nota": "Para que cada gerente lo use con su equipo después del taller.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nResultados del taller de riesgos estratégicos:\n[RESUMEN DEL TALLER DE RIESGOS]\n\nMi área o gerencia: [NOMBRE]\nHitos 2027 acordados en los cinco pilares: [PEGA AQUÍ LOS HITOS]\n\n1. Identifica qué riesgos del mapa dependen de mi área (como dueña, como responsable de un control o como fuente del riesgo).\n2. Para cada uno, propón un resultado clave 2027 que reduzca el riesgo y aporte a un hito acordado.\n3. Distingue entre resultados clave comprometidos y aspiracionales.\n4. Señala si algún riesgo de mi área no está cubierto por ningún OKR y qué haría falta.",
+  "archivo": "prompts/02-riesgos.md",
+  "modulo": "02-riesgos"
  },
- "prueba-hito": {
+ "mega-pilar": {
   "tipo": "prompt",
-  "titulo": "¿Este hito es verificable?",
-  "nota": "Pega uno o varios hitos.",
-  "texto": "Revisa estos hitos:\n[PEGA AQUÍ LOS HITOS]\n\nPara cada uno, evalúa:\n1. ¿Describe un resultado (algo que queda funcionando) y no una actividad (\"avanzar\", \"trabajar en\", \"impulsar\")?\n2. ¿Tiene fecha concreta?\n3. ¿Tiene una evidencia que cualquier persona podría comprobar?\n4. ¿Tiene un dueño único?\n5. ¿Se puede saber al final del año si se cumplió o no, sin discusión?\nReescribe los que fallen. Entrega una tabla: hito original | fallas | versión mejorada.",
-  "archivo": "prompts/02-metas-2027.md",
-  "modulo": "02-metas-2027"
+  "titulo": "Formula la MEGA 2030 de cada pilar",
+  "nota": "Para abrir el bloque. Una MEGA por pilar, en una frase.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nResultados de nuestro taller de riesgos estratégicos:\n[RESUMEN DEL TALLER DE RIESGOS]\n\nHorizonte: [2030 o 2031].\nIdeas o aspiraciones que ya tenemos: [PEGA AQUÍ LO QUE HAYA, AUNQUE SEA UNA FRASE]\n\nPara cada uno de los cinco pilares (rentabilidad, sostenibilidad, sistemas y procesos, personas, enfoque de largo plazo):\n1. Propón dos versiones de MEGA en una frase: una ambiciosa y una más prudente. Una MEGA describe un estado que se puede reconocer sin discusión cuando se logra.\n2. Di qué riesgo del mapa amenaza más esa MEGA.\n3. Indica si la MEGA se mide con un número (y cuál) o con un estado verificable.\n4. Marca como SUPUESTO todo lo que no esté en mi contexto. No inventes cifras.",
+  "archivo": "prompts/03-mega-2030.md",
+  "modulo": "03-mega-2030"
  },
- "coherencia-metas": {
+ "backcasting-mega": {
   "tipo": "prompt",
-  "titulo": "¿Las cinco metas se contradicen?",
-  "nota": "Al terminar el bloque de 2027.",
-  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nEstas son las metas 2027 propuestas:\n[PEGA AQUÍ LAS METAS DE LOS CINCO OBJETIVOS]\n\n1. Busca tensiones entre metas (por ejemplo: invertir en sistemas reduce la caja del año; crecer ventas sube cartera e inventario).\n2. Para cada tensión, propón cómo resolverla: secuencia, presupuesto, límite o prioridad explícita.\n3. Señala qué meta depende de otra para cumplirse.\n4. Dime si el conjunto es alcanzable con los recursos descritos en la ficha. Si no, qué ajustarías primero.",
-  "archivo": "prompts/02-metas-2027.md",
-  "modulo": "02-metas-2027"
- },
- "premortem-metas": {
-  "tipo": "prompt",
-  "titulo": "Pre-mortem de las metas 2027",
-  "nota": "10 minutos antes de cerrar el bloque.",
-  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nMetas 2027:\n[PEGA AQUÍ LAS METAS]\n\nImagina que es enero de 2028 y no cumplimos las metas. Escribe la historia de por qué fallamos:\n1. Las 5 causas más probables, ordenadas por probabilidad e impacto.\n2. Las señales tempranas que habríamos visto en el primer trimestre.\n3. La acción preventiva para cada causa y quién la lidera.\n4. Qué meta deberíamos ajustar hoy a la luz de este ejercicio.",
-  "archivo": "prompts/02-metas-2027.md",
-  "modulo": "02-metas-2027"
- },
- "abogado-metas": {
-  "tipo": "prompt",
-  "titulo": "Abogado del diablo sobre una meta",
-  "nota": "Para la meta en la que hay más consenso.",
-  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nMeta: [PEGA AQUÍ LA META]\n\nHaz de abogado del diablo:\n1. El mejor argumento de que esta meta es demasiado baja.\n2. El mejor argumento de que es demasiado alta.\n3. El supuesto más frágil del que depende.\n4. Qué evidencia nos haría cambiarla durante el año y quién debe vigilarla.",
-  "archivo": "prompts/02-metas-2027.md",
-  "modulo": "02-metas-2027"
- },
- "meta-largo-plazo": {
-  "tipo": "prompt",
-  "titulo": "De la aspiración a la meta de largo plazo",
-  "nota": "Para cada objetivo corporativo.",
-  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nHorizonte: [2030 o 2031].\nAspiración de largo plazo, si existe: [PEGA AQUÍ LA ASPIRACIÓN O MEGA]\n\nPara cada uno de los cinco objetivos:\n1. Propón una meta para el horizonte (número o hito), coherente con la meta 2027.\n2. Distingue entre meta comprometida (debemos cumplirla) y meta aspiracional (esperamos acercarnos).\n3. Explica qué tendría que ser verdad para lograrla (capacidades, inversiones, mercado).\n4. Marca como SUPUESTO todo lo que no esté en la ficha.",
-  "archivo": "prompts/03-ruta-largo-plazo.md",
-  "modulo": "03-ruta-largo-plazo"
+  "titulo": "De la MEGA hacia atrás: qué debe pasar cada año",
+  "nota": "El ejercicio central del bloque. Se hace pilar por pilar.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nPilar: [PILAR]\nMEGA al [2030 o 2031]: [PEGA AQUÍ LA MEGA]\nDónde estamos hoy (finales de 2026): [DESCRIBE LA SITUACIÓN ACTUAL]\n\nTrabaja hacia atrás desde la MEGA:\n1. ¿Qué tiene que ser verdad un año antes del horizonte para que la MEGA sea alcanzable? Escríbelo como hito verificable.\n2. Repite para cada año anterior hasta llegar a finales de 2027.\n3. Revisa el hito 2027 resultante: ¿es alcanzable desde donde estamos hoy en 12 meses? Si no, dime qué hay que ajustar (la MEGA, la ruta o los recursos).\n4. Señala el año con el salto más grande y qué lo hace creíble.\nCada hito con qué queda funcionando, evidencia y dueño único.",
+  "archivo": "prompts/03-mega-2030.md",
+  "modulo": "03-mega-2030"
  },
  "ruta-no-lineal": {
   "tipo": "prompt",
-  "titulo": "Reparte la meta entre 2028 y 2031 con lógica",
+  "titulo": "Revisa la ruta numérica de la MEGA, sin línea recta",
   "nota": "El taller copia la ruta que armaste y la inserta aquí.",
-  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nIndicador: [INDICADOR]\nRuta propuesta (año: valor):\n[PEGA AQUÍ LA RUTA]\n\nFactores que consideramos importantes:\n[PEGA AQUÍ LOS FACTORES]\n\n1. Evalúa si la forma de la ruta (lineal, curva S, curva J, escalones o rendimientos decrecientes) es coherente con los factores. Explica año por año qué la justifica.\n2. Propón la ruta que consideres más lógica, con el valor de cada año y la razón (por ejemplo: \"2028 crece poco porque la inversión en sistemas aún no madura\").\n3. Señala el año más arriesgado de la ruta y qué hito debería cumplirse antes para que sea creíble.\n4. Muestra un escenario conservador y uno ambicioso, con la misma lógica.\nNo repartas en línea recta salvo que lo justifiques.",
-  "archivo": "prompts/03-ruta-largo-plazo.md",
-  "modulo": "03-ruta-largo-plazo"
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nIndicador: [INDICADOR]\nRuta propuesta desde la línea base 2026 hasta la MEGA (año: valor):\n[PEGA AQUÍ LA RUTA]\n\nFactores que consideramos importantes:\n[PEGA AQUÍ LOS FACTORES]\n\n1. Evalúa si la forma de la ruta (lineal, curva S, curva J, escalones o rendimientos decrecientes) es coherente con los factores. Explica año por año qué la justifica.\n2. Propón la ruta que consideres más lógica, con el valor de cada año y la razón (por ejemplo: \"2028 crece poco porque la inversión en sistemas aún no madura\").\n3. Señala el año más arriesgado de la ruta y qué hito debería cumplirse antes para que sea creíble.\n4. Revisa el valor de 2027 que resulta de la ruta: ¿coincide con la meta 2027 que estamos considerando? Si no, ¿qué cambia: la forma de la ruta o la meta?\n5. Muestra un escenario conservador y uno ambicioso, con la misma lógica.\nNo repartas en línea recta salvo que lo justifiques.",
+  "archivo": "prompts/03-mega-2030.md",
+  "modulo": "03-mega-2030"
  },
  "escalera-hitos": {
   "tipo": "prompt",
-  "titulo": "Escalera de hitos hasta el horizonte",
-  "nota": "Para los objetivos que se miden con hitos.",
-  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nObjetivo: [SISTEMAS Y PROCESOS / PERSONAS / LARGO PLAZO]\nHito 2027: [PEGA AQUÍ EL HITO]\nSituación deseada en el horizonte: [DESCRIBE CÓMO SE VE EL ÉXITO EN 2030 O 2031]\n\n1. Propón un hito por año (2028 a horizonte) que lleve del hito 2027 a la situación deseada.\n2. Cada hito debe ser verificable: qué queda funcionando, evidencia y dueño.\n3. Señala dependencias: qué hito de otro objetivo debe cumplirse antes.\n4. Marca los años con más riesgo y por qué.",
-  "archivo": "prompts/03-ruta-largo-plazo.md",
-  "modulo": "03-ruta-largo-plazo"
+  "titulo": "Revisa la escalera de hitos de un pilar",
+  "nota": "Cuando la escalera del sitio ya tiene la MEGA y algunos años.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nPilar: [PILAR]\nEscalera actual (MEGA y hitos por año):\n[PEGA AQUÍ LA ESCALERA]\n\n1. Completa los años vacíos para que cada hito sea condición del siguiente, desde 2027 hasta la MEGA.\n2. Cada hito debe ser verificable: qué queda funcionando, evidencia y dueño.\n3. Señala dependencias: qué hito de otro objetivo debe cumplirse antes.\n4. Marca los años con más riesgo y por qué.",
+  "archivo": "prompts/03-mega-2030.md",
+  "modulo": "03-mega-2030"
  },
  "dependencias-ruta": {
   "tipo": "prompt",
   "titulo": "Mapa de dependencias entre objetivos",
   "nota": "Cuando ya tengas rutas de varios objetivos.",
   "texto": "Rutas por objetivo (año: meta o hito):\n[PEGA AQUÍ LAS RUTAS]\n\n1. Identifica qué metas dependen de otras (por ejemplo: rentabilidad 2029 depende del sistema automático de 2028).\n2. Dibuja las dependencias como lista: \"A habilita B en [año]\".\n3. Señala si alguna ruta asume un resultado antes de que su habilitador exista.\n4. Propón el orden de prioridades por año que hace coherente el conjunto.",
-  "archivo": "prompts/03-ruta-largo-plazo.md",
-  "modulo": "03-ruta-largo-plazo"
+  "archivo": "prompts/03-mega-2030.md",
+  "modulo": "03-mega-2030"
  },
  "escenarios-ruta": {
   "tipo": "prompt",
   "titulo": "Escenarios para probar la ruta",
   "nota": "Prueba de robustez.",
   "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nRuta de largo plazo propuesta:\n[PEGA AQUÍ LA RUTA]\n\n1. Elige las dos incertidumbres externas más importantes para este negocio (no inventes datos de mercado; describe la incertidumbre).\n2. Construye tres escenarios plausibles combinándolas.\n3. Para cada escenario, ¿la ruta sigue siendo alcanzable? ¿Qué meta ajustarías?\n4. Propón las señales que el comité debe vigilar cada trimestre para saber en qué escenario estamos.",
-  "archivo": "prompts/03-ruta-largo-plazo.md",
-  "modulo": "03-ruta-largo-plazo"
+  "archivo": "prompts/03-mega-2030.md",
+  "modulo": "03-mega-2030"
+ },
+ "meta-rentabilidad": {
+  "tipo": "prompt",
+  "titulo": "Afina la meta de rentabilidad por vertical",
+  "nota": "Usa el resultado del consolidador del taller. 10 minutos.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nMeta corporativa propuesta: utilidad operacional (operating income) de [X] % sobre ventas en 2027.\nDatos por vertical (ventas proyectadas 2027 y margen operacional esperado):\n[PEGA AQUÍ LA TABLA DEL CONSOLIDADOR]\n\n1. Verifica la consolidación: margen consolidado = (suma de utilidad operacional de cada vertical − gastos corporativos no asignados) ÷ ventas totales. Muestra el cálculo.\n2. ¿Qué margen necesitaría cada vertical para llegar a la meta si la otra se queda en su valor actual? Muestra las dos combinaciones.\n3. Propón un puente de rentabilidad: cuánto debería venir de precio, volumen, mezcla, costo y gasto. Marca como SUPUESTO toda cifra que no esté en mis datos.\n4. Dame el argumento más fuerte para subir la meta y el más fuerte para bajarla.",
+  "archivo": "prompts/04-hitos-2027.md",
+  "modulo": "04-hitos-2027"
+ },
+ "meta-caja": {
+  "tipo": "prompt",
+  "titulo": "Elige el indicador de caja y su meta",
+  "nota": "Dentro de Rentabilidad: el taller de riesgos ubicó la liquidez (riesgo 13) en este pilar.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nDentro del pilar de rentabilidad queremos una meta 2027 de caja que proteja la liquidez (en el taller de riesgos, \"Riesgo de liquidez\" quedó priorizado: presión en caja para cumplir con bancos, proveedores e inversiones; cartera de difícil recaudo; capital de trabajo ajustado). Opciones de indicador:\nA. Conversión de caja operativa = flujo de caja operativo ÷ EBITDA.\nB. Flujo de caja libre = flujo de caja operativo − inversiones (capex).\nC. Ciclo de conversión de efectivo (días) = días de cartera + días de inventario − días de proveedores.\n\nDatos disponibles: [PEGA AQUÍ LÍNEA BASE DE CAJA, CARTERA, INVENTARIO, PROVEEDORES Y CAPEX, SI LOS TIENES]\n\n1. Compara las tres opciones para una empresa con dos verticales distintas: comparabilidad entre verticales, sensibilidad a decisiones de inversión, facilidad de bajar a las áreas.\n2. Recomienda un indicador principal y uno operativo de soporte, con la razón.\n3. Propón cómo fijar la meta 2027 con los datos que tengo (y qué falta si no alcanza).\n4. Muestra qué áreas mueven cada componente (por ejemplo: cartera → comercial y crédito; inventario → operaciones y compras; proveedores → compras y finanzas).",
+  "archivo": "prompts/04-hitos-2027.md",
+  "modulo": "04-hitos-2027"
+ },
+ "palancas-caja": {
+  "tipo": "prompt",
+  "titulo": "Palancas del ciclo de caja por vertical",
+  "nota": "Para pasar de la meta de caja a acciones.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nCiclo de conversión de efectivo actual por vertical (días de cartera, inventario y proveedores):\n[PEGA AQUÍ LOS DÍAS POR VERTICAL]\n\n1. Calcula el ciclo por vertical y el consolidado ponderado por ventas.\n2. Para cada componente, propón 2 palancas concretas y el área dueña.\n3. Estima el efecto en caja de reducir 5 días cada componente (muestra la fórmula: ventas o costo diario × días).\n4. Señala las palancas que podrían dañar otro objetivo (por ejemplo, apretar proveedores o cortar inventario y perder ventas).",
+  "archivo": "prompts/04-hitos-2027.md",
+  "modulo": "04-hitos-2027"
+ },
+ "hitos-sostenibilidad": {
+  "tipo": "prompt",
+  "titulo": "Define los hitos de sostenibilidad frente al entorno",
+  "nota": "Sostenibilidad según el taller de riesgos: competencia, riesgo político, demanda, infraestructura, clima y grupos de interés.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nEn nuestro taller de riesgos estratégicos, el pilar de sostenibilidad agrupa seis riesgos, ninguno priorizado por Presidencia:\n- 6 Competencia (alto)\n- 7 Riesgo político (alto)\n- 11 Reducción de la demanda (moderado)\n- 16 Infraestructura organizacional deficiente (moderado)\n- 25 Cambio climático (moderado)\n- 28 Fallas en el relacionamiento con grupos de interés (bajo)\n\nLo que ya hacemos frente a estos temas: [DESCRIBE BREVEMENTE, SI LO SABES]\n\n1. Explica en dos líneas qué significa para nosotros \"sostenibilidad del negocio\" si la leemos desde estos seis riesgos.\n2. Propón 3 opciones de hito 2027 que nos hagan menos vulnerables al entorno (por ejemplo, una capacidad de vigilancia, un plan de continuidad, una diversificación). Cada una con qué queda funcionando, fecha, evidencia y dueño único.\n3. Para cada opción, di qué riesgo reduce y cómo sabríamos a fin de 2027 que lo redujo.\n4. Si alguno se puede medir con un número de apoyo, propónlo y di qué dato necesitamos.\nNo inventes datos de mercado: si algo depende de información que no tengo, márcalo como SUPUESTO.",
+  "archivo": "prompts/04-hitos-2027.md",
+  "modulo": "04-hitos-2027"
+ },
+ "hitos-sistemas": {
+  "tipo": "prompt",
+  "titulo": "Valida o define los hitos de sistemas y procesos",
+  "nota": "Para metas que no son un número sino sistemas automáticos establecidos.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nCandidatos a \"sistemas automáticos\" que tenemos identificados (si no hay, déjalo vacío):\n[PEGA AQUÍ LA LISTA DE SISTEMAS O PROCESOS CANDIDATOS]\n\nRiesgos de este pilar en el taller de riesgos: 3 Ataque cibernético (alto, priorizado, control fuerte) y 5 Transformación digital (alto, control débil); además responsabilidad de producto, licencias y permisos, y normatividad.\n\n1. Evalúa cada candidato con estos criterios (1 a 5): impacto en rentabilidad o caja, reducción de los riesgos de este pilar, número de áreas que beneficia, dependencia de personas clave hoy, factibilidad en 12 meses, riesgo de implementación.\n2. Recomienda 1 o 2 hitos para 2027. Redáctalos como resultado verificable: qué queda funcionando, desde cuándo, cómo se comprueba y quién es el dueño.\n3. Propón, si aplica, un número que acompañe el hito (por ejemplo, % de transacciones procesadas sin intervención manual).\n4. Si la lista está vacía, propón preguntas para identificar candidatos en cada vertical; no inventes sistemas.",
+  "archivo": "prompts/04-hitos-2027.md",
+  "modulo": "04-hitos-2027"
+ },
+ "hitos-personas": {
+  "tipo": "prompt",
+  "titulo": "Define el hito de personas 2027",
+  "nota": "Construye sobre lo que se hizo en 2026.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nLo que hicimos en personas en 2026 y lo que sabemos hoy:\n[PEGA AQUÍ HITOS 2026, RESULTADOS DE MEDICIONES Y PLAN DE ACCIÓN, SI EXISTEN]\n\nEn el taller de riesgos, los cuatro riesgos de personas quedaron priorizados por Presidencia:\n- 4 Capacidad organizacional deficiente (alto): brechas de competencias (vertical industrial, IA), procesos que trabajan como islas, decisiones reactivas.\n- 14 Estrategia de talento humano (moderado): rotación de personal capacitado, fuga de conocimiento crítico, faltan perfiles comerciales.\n- 15 Accidentes laborales por alto riesgo previsible (moderado): manipulación de litio, alturas y equipos energizados.\n- 22 Transformación cultural (moderado): resistencia al cambio en líderes, comunicación insuficiente, roles poco alineados.\n\n1. Propón 3 opciones de hito 2027 que construyan sobre lo hecho (no que empiecen de cero) y que reduzcan uno o más de estos riesgos.\n2. Para cada opción: entregable verificable, fecha, evidencia, dueño, riesgo que reduce y cómo se conecta con rentabilidad o sistemas (Personas + Sistemas y procesos = Rentabilidad).\n3. Recomienda una y explica por qué.\n4. Si no hay información de resultados de 2026, dime qué debo traer para decidir.",
+  "archivo": "prompts/04-hitos-2027.md",
+  "modulo": "04-hitos-2027"
+ },
+ "prueba-hito": {
+  "tipo": "prompt",
+  "titulo": "¿Este hito es verificable?",
+  "nota": "Pega uno o varios hitos.",
+  "texto": "Revisa estos hitos:\n[PEGA AQUÍ LOS HITOS]\n\nPara cada uno, evalúa:\n1. ¿Describe un resultado (algo que queda funcionando) y no una actividad (\"avanzar\", \"trabajar en\", \"impulsar\")?\n2. ¿Tiene fecha concreta?\n3. ¿Tiene una evidencia que cualquier persona podría comprobar?\n4. ¿Tiene un dueño único?\n5. ¿Se puede saber al final del año si se cumplió o no, sin discusión?\nReescribe los que fallen. Entrega una tabla: hito original | fallas | versión mejorada.",
+  "archivo": "prompts/04-hitos-2027.md",
+  "modulo": "04-hitos-2027"
+ },
+ "coherencia-metas": {
+  "tipo": "prompt",
+  "titulo": "¿Las cinco metas se contradicen?",
+  "nota": "Al terminar el bloque de 2027.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nEstas son las metas 2027 propuestas:\n[PEGA AQUÍ LAS METAS DE LOS CINCO OBJETIVOS]\n\n1. Busca tensiones entre metas (por ejemplo: invertir en sistemas reduce la caja del año; crecer ventas sube cartera e inventario).\n2. Para cada tensión, propón cómo resolverla: secuencia, presupuesto, límite o prioridad explícita.\n3. Señala qué meta depende de otra para cumplirse.\n4. Dime si el conjunto es alcanzable con los recursos descritos en la ficha. Si no, qué ajustarías primero.",
+  "archivo": "prompts/04-hitos-2027.md",
+  "modulo": "04-hitos-2027"
+ },
+ "premortem-metas": {
+  "tipo": "prompt",
+  "titulo": "Pre-mortem de las metas 2027",
+  "nota": "10 minutos antes de cerrar el bloque.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nMetas 2027:\n[PEGA AQUÍ LAS METAS]\n\nImagina que es enero de 2028 y no cumplimos las metas. Escribe la historia de por qué fallamos:\n1. Las 5 causas más probables, ordenadas por probabilidad e impacto.\n2. Las señales tempranas que habríamos visto en el primer trimestre.\n3. La acción preventiva para cada causa y quién la lidera.\n4. Qué meta deberíamos ajustar hoy a la luz de este ejercicio.",
+  "archivo": "prompts/04-hitos-2027.md",
+  "modulo": "04-hitos-2027"
+ },
+ "abogado-metas": {
+  "tipo": "prompt",
+  "titulo": "Abogado del diablo sobre una meta",
+  "nota": "Para la meta en la que hay más consenso.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nMeta: [PEGA AQUÍ LA META]\n\nHaz de abogado del diablo:\n1. El mejor argumento de que esta meta es demasiado baja.\n2. El mejor argumento de que es demasiado alta.\n3. El supuesto más frágil del que depende.\n4. Qué evidencia nos haría cambiarla durante el año y quién debe vigilarla.",
+  "archivo": "prompts/04-hitos-2027.md",
+  "modulo": "04-hitos-2027"
  },
  "cascada-vertical": {
   "tipo": "prompt",
   "titulo": "Baja las metas corporativas a cada vertical",
   "nota": "Primer nivel de la cascada.",
   "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nMetas corporativas 2027:\n[PEGA AQUÍ LAS METAS]\n\n1. Para cada vertical, propón su meta en cada objetivo, de forma que la suma (o la consolidación acordada) dé la meta corporativa.\n2. Muestra la prueba: tabla con vertical A, vertical B, gastos no asignados y consolidado.\n3. Indica qué metas son comunes a ambas verticales (por ejemplo, un hito de personas) y cuáles son propias.",
-  "archivo": "prompts/04-cascada.md",
-  "modulo": "04-cascada"
+  "archivo": "prompts/05-cascada.md",
+  "modulo": "05-cascada"
  },
  "okr-area": {
   "tipo": "prompt",
   "titulo": "Propón los OKR de un área alineados a las metas",
   "nota": "Para cada área o proceso. Usa la misión y los indicadores del mapa de procesos.",
   "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nÁrea o proceso: [NOMBRE]\nMisión del área (del mapa de procesos): [MISIÓN]\nIndicadores de proceso acordados: [INDICADORES]\nMetas corporativas y de la vertical a las que aporta: [METAS]\n\nPropón entre 2 y 3 OKR para 2027:\n1. Objetivo: cualitativo, inspirador, conectado a una meta corporativa (dila).\n2. Entre 2 y 4 resultados clave por objetivo: número, línea base, meta y fecha. Que midan resultados, no actividades.\n3. Marca cada OKR como comprometido (debe cumplirse al 100 %) o aspiracional.\n4. Explica en una frase cómo cada resultado clave mueve la meta corporativa.\n5. Señala qué otra área debe colaborar para lograrlo.",
-  "archivo": "prompts/04-cascada.md",
-  "modulo": "04-cascada"
+  "archivo": "prompts/05-cascada.md",
+  "modulo": "05-cascada"
  },
  "revisar-okr": {
   "tipo": "prompt",
   "titulo": "Revisa la calidad de unos OKR",
   "nota": "Para el líder que recibe los OKR de su equipo.",
   "texto": "Revisa estos OKR:\n[PEGA AQUÍ LOS OKR]\n\nMetas superiores a las que deben aportar:\n[PEGA AQUÍ LAS METAS]\n\nPara cada OKR, evalúa:\n1. ¿El objetivo se conecta con una meta superior?\n2. ¿Los resultados clave miden resultado y no actividad?\n3. ¿Tienen línea base, meta y fecha?\n4. ¿Son demasiados? (más de 3 objetivos o más de 4 resultados clave por objetivo).\n5. ¿Hay alguno que se podría cumplir sin que la meta superior se mueva?\nEntrega una tabla con el diagnóstico y la versión mejorada.",
-  "archivo": "prompts/04-cascada.md",
-  "modulo": "04-cascada"
+  "archivo": "prompts/05-cascada.md",
+  "modulo": "05-cascada"
  },
  "prueba-suficiencia": {
   "tipo": "prompt",
   "titulo": "Si todas las áreas cumplen, ¿se cumple la meta?",
   "nota": "La prueba clave de la cascada. El taller inserta la matriz de contribución.",
   "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nMatriz de contribución (áreas × objetivos; D = dueño, C = contribuye):\n[PEGA AQUÍ LA MATRIZ]\n\nMetas corporativas 2027:\n[PEGA AQUÍ LAS METAS]\n\n1. Para cada objetivo, ¿las áreas marcadas son suficientes para lograr la meta si cumplen? ¿Qué falta?\n2. Señala objetivos sin dueño o con más de un dueño.\n3. Señala áreas que no aportan a ningún objetivo y pregunta qué aportan.\n4. Propón ajustes a la matriz.",
-  "archivo": "prompts/04-cascada.md",
-  "modulo": "04-cascada"
+  "archivo": "prompts/05-cascada.md",
+  "modulo": "05-cascada"
  },
  "ritmo-seguimiento": {
   "tipo": "prompt",
   "titulo": "Diseña el ritmo de seguimiento",
   "nota": "Para que las metas no se queden en el documento.",
   "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nPropón un ritmo de seguimiento de metas y OKR para 2027:\n1. Qué se revisa cada mes, cada trimestre y al cierre del año, y en qué espacio (comité, reunión de área).\n2. Cómo se califica el avance de OKR comprometidos y aspiracionales.\n3. Qué hacer cuando una meta va en rojo: quién decide si se ajusta y con qué criterio.\n4. Una plantilla de informe de una página por área.",
-  "archivo": "prompts/04-cascada.md",
-  "modulo": "04-cascada"
+  "archivo": "prompts/05-cascada.md",
+  "modulo": "05-cascada"
  },
  "agente-metas-area": {
   "tipo": "agente",
   "titulo": "Agente para que cada área fije sus metas",
   "nota": "Para entregar a cada líder de área. En Copilot: Crear agente. En ChatGPT: un GPT. En Claude: un Proyecto.",
   "texto": "Eres el asistente de planeación de un área de la empresa. Ayudas al líder del área y a su equipo a fijar metas y OKR 2027 alineados a las metas corporativas y de su vertical.\n\nContexto permanente (pégalo en el conocimiento del agente):\n- Metas corporativas 2027 y de largo plazo.\n- Metas de la vertical.\n- Misión e indicadores del área según el mapa de procesos.\n\nCómo trabajas:\n1. Primero preguntas: qué área es, a qué vertical pertenece, cuál es su misión y qué indicadores tiene.\n2. Muestras a qué metas corporativas aporta el área (directo o habilitador).\n3. Propones entre 2 y 3 OKR con resultados clave medibles: línea base, meta, fecha, dueño.\n4. Aplicas la prueba: \"si cumplimos esto, ¿se mueve la meta corporativa?\". Si la respuesta es no, lo reescribes.\n5. Distingues OKR comprometidos y aspiracionales.\n6. Nunca inventas cifras: si falta una línea base, la pides o la marcas como POR DEFINIR.\n7. Cierras con una tabla lista para copiar al tablero de cascada.",
-  "archivo": "prompts/04-cascada.md",
-  "modulo": "04-cascada"
+  "archivo": "prompts/05-cascada.md",
+  "modulo": "05-cascada"
+ },
+ "sesion-okr-equipo": {
+  "tipo": "prompt",
+  "titulo": "Prepara la sesión de OKR con tu equipo",
+  "nota": "Para cada gerente, al salir del taller. Úsalo con los acuerdos del día.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nSoy gerente de: [ÁREA O GERENCIA]\nAcuerdos del taller (MEGA 2030 e hitos 2027 por pilar):\n[PEGA AQUÍ LOS ACUERDOS]\n\nResultados del taller de riesgos estratégicos:\n[RESUMEN DEL TALLER DE RIESGOS]\n\nPrepara una sesión de 90 minutos con mi equipo para definir nuestros OKR 2027:\n1. Agenda con tiempos.\n2. Los hitos corporativos a los que mi área aporta de forma directa y los que solo habilita.\n3. Los riesgos del mapa que dependen de mi área.\n4. Un borrador de 2 a 3 objetivos con 2 a 4 resultados clave cada uno, para discutir (no para imponer). Marca cada resultado clave como comprometido o aspiracional.\n5. Las preguntas que debo hacerle al equipo para mejorar el borrador.\nNo inventes cifras: deja [LÍNEA BASE] donde falte un dato.",
+  "archivo": "prompts/05-cascada.md",
+  "modulo": "05-cascada"
  },
  "documento-metas": {
   "tipo": "prompt",
-  "titulo": "Redacta el documento de metas 2027 y de largo plazo",
+  "titulo": "Redacta el documento de acuerdos: MEGA 2030 e hitos 2027",
   "nota": "El taller compila lo que trabajaron y lo inserta aquí.",
-  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nEsto es lo que definimos en el taller:\n[PEGA AQUÍ EL BORRADOR DEL DOCUMENTO DE METAS]\n\nRedacta el documento de metas en máximo dos páginas:\n1. Resumen ejecutivo: las cinco metas 2027 en una tabla (objetivo, tipo, indicador o hito, línea base, meta, dueño).\n2. La meta de largo plazo y la ruta por año, con la lógica de la forma de la ruta.\n3. Reglas de consolidación entre verticales.\n4. Lo que queda provisional, quién lo cierra y cuándo.\n5. Siguientes pasos para la cascada a áreas y equipos.\nNo agregues metas ni cifras que no estén en el borrador.",
-  "archivo": "prompts/05-cierre.md",
-  "modulo": "05-cierre"
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nEsto es lo que definimos en el taller:\n[PEGA AQUÍ EL BORRADOR DEL DOCUMENTO DE METAS]\n\nRedacta el documento de metas en máximo dos páginas:\n1. La MEGA de cada pilar al horizonte, en una frase.\n2. Los hitos de finales de 2027 por pilar en una tabla (pilar, hito o meta, evidencia, dueño, riesgo que reduce).\n3. La escalera de hitos por año entre 2027 y el horizonte.\n4. Reglas de consolidación entre verticales para la meta de rentabilidad.\n5. Lo que queda provisional, quién lo cierra y cuándo.\n6. Qué se lleva cada gerente para definir los OKR con su equipo.\nNo agregues metas ni cifras que no estén en el borrador.",
+  "archivo": "prompts/06-cierre.md",
+  "modulo": "06-cierre"
  },
  "comunicar-metas": {
   "tipo": "prompt",
   "titulo": "Comunica las metas a la organización",
   "nota": "Para el mensaje de la gerencia.",
   "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nMetas definidas:\n[PEGA AQUÍ LAS METAS]\n\nEscribe dos versiones del mensaje:\n1. Para líderes de área (una página): qué se definió, por qué, qué se espera de cada área y el calendario de la cascada.\n2. Para toda la organización (media página): el propósito, las metas en lenguaje simple y cómo cada persona puede aportar.\nSeñala qué cifras conviene no publicar a toda la organización.",
-  "archivo": "prompts/05-cierre.md",
-  "modulo": "05-cierre"
+  "archivo": "prompts/06-cierre.md",
+  "modulo": "06-cierre"
  },
  "siguientes-pasos": {
   "tipo": "prompt",
   "titulo": "Plan de las próximas 6 semanas",
   "nota": "Para cerrar el taller con fechas y responsables.",
-  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nAcuerdos del taller:\n[PEGA AQUÍ LOS COMPROMISOS]\n\nArma un plan de 6 semanas para:\n1. Cerrar las metas provisionales.\n2. Bajar las metas a cada vertical y a cada área (con el agente de metas por área).\n3. Conectar los OKR con los indicadores del mapa de procesos.\n4. Montar el tablero de cascada y el ritmo de seguimiento.\nTabla: semana, actividad, responsable, entregable.",
-  "archivo": "prompts/05-cierre.md",
-  "modulo": "05-cierre"
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nAcuerdos del taller:\n[PEGA AQUÍ LOS COMPROMISOS]\n\nArma un plan de 6 semanas para:\n1. Cerrar las metas provisionales.\n2. Que cada gerente defina los OKR con su equipo a partir de los hitos 2027 (con el agente de metas por área).\n3. Convertir los 8 riesgos priorizados en planes de tratamiento conectados con los hitos.\n4. Conectar los OKR con los indicadores del mapa de procesos.\n5. Montar el tablero de cascada y el ritmo de seguimiento.\nTabla: semana, actividad, responsable, entregable.",
+  "archivo": "prompts/06-cierre.md",
+  "modulo": "06-cierre"
  }
 };

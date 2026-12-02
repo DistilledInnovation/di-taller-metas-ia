@@ -1,6 +1,6 @@
-# 05 · Cierre: el documento de metas y los siguientes pasos
+# 06 · Cierre: el documento de metas y los siguientes pasos
 
-### [prompt] documento-metas · Redacta el documento de metas 2027 y de largo plazo
+### [prompt] documento-metas · Redacta el documento de acuerdos: MEGA 2030 e hitos 2027
 > El taller compila lo que trabajaron y lo inserta aquí.
 ```txt
 Mi contexto:
@@ -10,11 +10,12 @@ Esto es lo que definimos en el taller:
 [PEGA AQUÍ EL BORRADOR DEL DOCUMENTO DE METAS]
 
 Redacta el documento de metas en máximo dos páginas:
-1. Resumen ejecutivo: las cinco metas 2027 en una tabla (objetivo, tipo, indicador o hito, línea base, meta, dueño).
-2. La meta de largo plazo y la ruta por año, con la lógica de la forma de la ruta.
-3. Reglas de consolidación entre verticales.
-4. Lo que queda provisional, quién lo cierra y cuándo.
-5. Siguientes pasos para la cascada a áreas y equipos.
+1. La MEGA de cada pilar al horizonte, en una frase.
+2. Los hitos de finales de 2027 por pilar en una tabla (pilar, hito o meta, evidencia, dueño, riesgo que reduce).
+3. La escalera de hitos por año entre 2027 y el horizonte.
+4. Reglas de consolidación entre verticales para la meta de rentabilidad.
+5. Lo que queda provisional, quién lo cierra y cuándo.
+6. Qué se lleva cada gerente para definir los OKR con su equipo.
 No agregues metas ni cifras que no estén en el borrador.
 ```
 
@@ -44,8 +45,9 @@ Acuerdos del taller:
 
 Arma un plan de 6 semanas para:
 1. Cerrar las metas provisionales.
-2. Bajar las metas a cada vertical y a cada área (con el agente de metas por área).
-3. Conectar los OKR con los indicadores del mapa de procesos.
-4. Montar el tablero de cascada y el ritmo de seguimiento.
+2. Que cada gerente defina los OKR con su equipo a partir de los hitos 2027 (con el agente de metas por área).
+3. Convertir los 8 riesgos priorizados en planes de tratamiento conectados con los hitos.
+4. Conectar los OKR con los indicadores del mapa de procesos.
+5. Montar el tablero de cascada y el ritmo de seguimiento.
 Tabla: semana, actividad, responsable, entregable.
 ```

@@ -1,8 +1,35 @@
-# Ruta al largo plazo
+# MEGA 2030 y escalera hacia atrás
 
-Repartir la meta del horizonte en partes iguales casi nunca refleja cómo se mueve un negocio. Elige la forma de la ruta y justifícala.
+Primero se acuerda la MEGA (Meta Grande y Ambiciosa) de cada pilar. Después se camina hacia atrás: ¿qué tiene que ser verdad un año antes? Y así hasta llegar a finales de 2027.
 
-## Cinco formas
+## Paso 1 · La MEGA de cada pilar
+
+Una buena MEGA:
+- Se dice en una frase.
+- Se reconoce sin discusión cuando se logra.
+- Es ambiciosa y creíble frente a los riesgos del pilar.
+
+| Pilar | MEGA 2030 | ¿Número o estado verificable? | Riesgo que más la amenaza |
+|---|---|---|---|
+| Rentabilidad | | | |
+| Sostenibilidad | | | |
+| Sistemas y procesos | | | |
+| Personas | | | |
+| Enfoque de largo plazo | | | |
+
+## Paso 2 · Hacia atrás, año por año
+
+| Pilar | MEGA 2030 | ← 2029 | ← 2028 | ← 2027 |
+|---|---|---|---|---|
+| Rentabilidad | | | | |
+| Sostenibilidad | | | | |
+| Sistemas y procesos | | | | |
+| Personas | | | | |
+| Enfoque de largo plazo | | | | |
+
+Revisión: ¿el hito 2027 es alcanzable en 12 meses desde donde estamos hoy? Si no, se ajusta la MEGA, la ruta o los recursos.
+
+## Cuando la MEGA es un número: la forma de la ruta
 
 | Forma | Cómo se ve | Cuándo usarla |
 |---|---|---|
@@ -12,40 +39,13 @@ Repartir la meta del horizonte en partes iguales casi nunca refleja cómo se mue
 | Escalones | Saltos al cumplir un hito | Un sistema en marcha, una planta, un canal nuevo |
 | Rendimientos decrecientes | Mucho al inicio, después cuesta más | Palancas fáciles que se agotan |
 
-## Factores que dan forma a la ruta
+**Indicador:**  · **Línea base 2026:**  · **MEGA:**  · **Forma elegida:**
 
-- Maduración de los frentes estratégicos
-- Inversiones previstas y su retorno
-- Curva de adopción de sistemas
-- Capacidad del equipo y del talento
-- Ciclo de mercado de cada vertical
-- Dependencias entre objetivos
-- Renuncias que liberan recursos
-- Estacionalidad y ciclo de caja
-
-## Plantilla por indicador
-
-**Indicador:**  
-**Línea base 2026:**  · **Meta 2027:**  · **Meta del horizonte:**  
-**Forma elegida:**  
-**Comprometida o aspiracional:**
-
-| Año | Valor | Por qué este valor | Hito que lo hace creíble |
+| Año | Valor que pide la ruta | Por qué | Hito que lo hace creíble |
 |---|---|---|---|
 | 2027 | | | |
 | 2028 | | | |
 | 2029 | | | |
 | 2030 | | | |
-| 2031 | | | |
 
-**Año más arriesgado y por qué:**  
-**Escenario conservador:**  
-**Escenario ambicioso:**
-
-## Escalera de hitos (objetivos sin número)
-
-| Objetivo | 2027 | 2028 | 2029 | 2030 | 2031 |
-|---|---|---|---|---|---|
-| Sistemas y procesos | | | | | |
-| Personas | | | | | |
-| Enfoque de largo plazo | | | | | |
+**¿El valor de 2027 coincide con la meta 2027 que estamos considerando?** Si no, ¿qué cambia: la forma, la meta o la MEGA?

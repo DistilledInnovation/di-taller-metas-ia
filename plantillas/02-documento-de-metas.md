@@ -1,43 +1,52 @@
-# Documento de metas 2027 y ruta al largo plazo
+# Documento de acuerdos · MEGA 2030 e hitos 2027
 
-**Empresa:**  
-**Fecha de aprobación:**  
-**Horizonte:** 2030 / 2031
+**Empresa:** TRONEX  
+**Fecha:**  
+**Horizonte de la MEGA:** 2030 / 2031
 
-## 1. Metas 2027
+## 1. MEGA por pilar
 
-| # | Objetivo | Tipo | Indicador o hito | Línea base 2026 | Meta 2027 | Comprometida o aspiracional | Dueño |
-|---|---|---|---|---|---|---|---|
-| 1 | Rentabilidad | Número | Utilidad operacional ÷ ventas | | | Comprometida | |
-| 2 | Sostenibilidad | Número | Conversión de caja (flujo de caja operativo ÷ EBITDA) y ciclo de conversión de efectivo | | | Comprometida | |
-| 3 | Sistemas y procesos | Hito | | | | | |
-| 4 | Personas | Hito | | | | | |
-| 5 | Enfoque de largo plazo | Hito | | | | | |
+| Pilar | MEGA en una frase | Se mide con | Riesgo que más la amenaza |
+|---|---|---|---|
+| Rentabilidad (incluye caja) | | Utilidad operacional ÷ ventas | |
+| Sostenibilidad | | | |
+| Sistemas y procesos | | | |
+| Personas | | | |
+| Enfoque de largo plazo | | | |
 
-## 2. Metas por vertical y consolidación
+## 2. Escalera hacia atrás
 
-| Objetivo | Vertical 1 | Vertical 2 | No asignado | Consolidado | Regla |
+| Pilar | MEGA | Año anterior | … | Finales de 2027 |
+|---|---|---|---|---|
+| Rentabilidad | | | | |
+| Sostenibilidad | | | | |
+| Sistemas y procesos | | | | |
+| Personas | | | | |
+| Enfoque de largo plazo | | | | |
+
+## 3. Hitos y metas de finales de 2027
+
+| Pilar | Hito o meta | Evidencia | Dueño | Riesgo que reduce | Comprometido o aspiracional |
 |---|---|---|---|---|---|
-| Rentabilidad | | | Gastos corporativos | | Ponderado por ventas |
-| Sostenibilidad | | | | | Ponderado por ventas |
-| Sistemas y procesos | | | | | Hito común o suma de hitos |
-| Personas | | | | | Hito común |
-| Enfoque de largo plazo | | | | | Hito común |
+| Rentabilidad | Utilidad operacional ÷ ventas: 3 % (por afinar) | | | | Comprometido |
+| Rentabilidad · caja | | | | 13 Liquidez | |
+| Sostenibilidad | | | | | |
+| Sistemas y procesos | | | | | |
+| Personas | | | | | |
+| Enfoque de largo plazo | | | | | |
 
-## 3. Ruta al horizonte
+## 4. Riesgos priorizados y los hitos que los reducen
 
-| Objetivo | 2027 | 2028 | 2029 | 2030 | 2031 | Forma de la ruta | Por qué |
-|---|---|---|---|---|---|---|---|
-| Rentabilidad | | | | | | | |
-| Sostenibilidad | | | | | | | |
-| Sistemas y procesos | | | | | | | |
-| Personas | | | | | | | |
-| Enfoque de largo plazo | | | | | | | |
-
-## 4. Supuestos y riesgos
-
-- Supuesto:  · Señal que lo vigila:  · Responsable:
-- Riesgo principal (pre-mortem):  · Acción preventiva:
+| Riesgo | Hito 2027 que lo reduce | Dueño del plan de tratamiento |
+|---|---|---|
+| 4 Capacidad organizacional deficiente | | |
+| 14 Estrategia de talento humano | | |
+| 15 Accidentes laborales | | |
+| 22 Transformación cultural | | |
+| 3 Ataque cibernético | | |
+| 13 Riesgo de liquidez | | |
+| 21 Gestión de proyectos | | |
+| 17 Fraude | | |
 
 ## 5. Lo que queda provisional
 
@@ -45,12 +54,12 @@
 |---|---|---|---|
 | | | | |
 
-## 6. Siguientes pasos: cascada a áreas y equipos
+## 6. Siguientes pasos
 
 | Semana | Actividad | Responsable | Entregable |
 |---|---|---|---|
-| 1 | Cerrar lo provisional | | |
-| 2 | Metas por vertical | | |
-| 3–4 | Sesiones de OKR por área | | |
-| 5 | Prueba de suficiencia | | |
+| 1 | Cerrar lo provisional y enviar el documento | | |
+| 2–3 | Sesión de OKR de cada gerente con su equipo | | |
+| 3–4 | Planes de tratamiento de los 8 riesgos priorizados | | |
+| 5 | Prueba de suficiencia: si todos cumplen, ¿se cumplen los hitos? | | |
 | 6 | Tablero y ritmo de seguimiento | | |

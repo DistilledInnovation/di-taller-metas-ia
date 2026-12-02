@@ -1,6 +1,6 @@
 # Hitos verificables
 
-Para objetivos que no se miden con un número: sistemas y procesos, personas, enfoque de largo plazo.
+Para los pilares que no se miden con un número: sostenibilidad, sistemas y procesos, personas y enfoque de largo plazo. Cada hito dice, además, qué riesgo del taller de riesgos reduce.
 
 ## La prueba de los cinco criterios
 

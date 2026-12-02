@@ -115,7 +115,7 @@ const ctrlButtons = (el, items, onPick) => { el.innerHTML = items.map((t, i) => 
   const panel = document.getElementById('suma-panel');
   const TXT = [
     ['Por vertical', 'Cada vertical aporta a los cinco objetivos con su propio tamaño, margen y ritmo. Son dos negocios distintos: sumarlos exige reglas explícitas.'],
-    ['Consolidado', 'La meta corporativa es la consolidación: promedio ponderado por ventas en rentabilidad y caja (menos lo que no se asigna a ninguna vertical) y hitos comunes o sumados en sistemas, personas y largo plazo.']
+    ['Consolidado', 'La meta corporativa es la consolidación: promedio ponderado por ventas en rentabilidad, incluida la caja (menos lo que no se asigna a ninguna vertical), e hitos comunes o sumados en sostenibilidad, sistemas, personas y largo plazo.']
   ];
   let st = 0, auto = !reduce, t0 = 0, k = 0;
   const setBtn = ctrlButtons(document.getElementById('suma-ctrls'), TXT.map(x => x[0]), (i, user) => { show(i); if (user) auto = false; });
@@ -150,10 +150,10 @@ const ctrlButtons = (el, items, onPick) => { el.innerHTML = items.map((t, i) => 
   // ejes y marcas de año
   const axMat = new THREE.LineBasicMaterial({ color: C.cyan, transparent: true, opacity: .35 });
   grp.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(X0 - .4, -.6, 2.6), new THREE.Vector3(X1 + .4, -.6, 2.6)]), axMat));
-  for (let k = 0; k <= n; k++) { const o = new THREE.Object3D(); o.position.set(X0 + (X1 - X0) * k / n, -1.0, 2.6); grp.add(o); S.label(String(2027 + k), o, 'lbl yr'); }
+  for (let k = 0; k <= n; k++) { const o = new THREE.Object3D(); o.position.set(X0 + (X1 - X0) * k / n, -1.0, 2.6); grp.add(o); S.label(String(2026 + k), o, 'lbl yr'); }
   const pStart = new THREE.Vector3(X0, Y0, 0), pEnd = new THREE.Vector3(X1, Y1, 0);
-  const sA = new THREE.Object3D(); sA.position.set(X0 - .2, Y0 + .7, 0); grp.add(sA); S.label('Meta 2027', sA);
-  const sB = new THREE.Object3D(); sB.position.set(X1, Y1 + .75, 0); grp.add(sB); S.label('Meta del horizonte', sB);
+  const sA = new THREE.Object3D(); sA.position.set(X0 - .2, Y0 + .7, 0); grp.add(sA); S.label('Hoy · 2026', sA);
+  const sB = new THREE.Object3D(); sB.position.set(X1, Y1 + .75, 0); grp.add(sB); S.label('MEGA 2030', sB);
   const curves = SH.map(([k, t, f], i) => {
     const z = (i - 2) * .9;
     const pts = []; for (let s = 0; s <= 60; s++) { const u = s / 60; pts.push(new THREE.Vector3(X0 + (X1 - X0) * u, Y0 + (Y1 - Y0) * f(u), z * Math.sin(Math.PI * u))); }

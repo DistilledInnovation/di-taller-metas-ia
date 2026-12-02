@@ -1,6 +1,6 @@
-# 04 · Cascada: de la meta corporativa a las áreas y los equipos
+# 05 · Cascada: de los hitos corporativos a los OKR de cada gerencia
 
-Este bloque se deja planteado en el taller. Cada área lo repite después, con su equipo, usando estos prompts.
+Cada gerente sale del taller con estos insumos para definir los OKR con su equipo. Los prompts sirven para repetir el ejercicio en cada área.
 
 ### [prompt] cascada-vertical · Baja las metas corporativas a cada vertical
 > Primer nivel de la cascada.
@@ -102,4 +102,26 @@ Cómo trabajas:
 5. Distingues OKR comprometidos y aspiracionales.
 6. Nunca inventas cifras: si falta una línea base, la pides o la marcas como POR DEFINIR.
 7. Cierras con una tabla lista para copiar al tablero de cascada.
+```
+
+### [prompt] sesion-okr-equipo · Prepara la sesión de OKR con tu equipo
+> Para cada gerente, al salir del taller. Úsalo con los acuerdos del día.
+```txt
+Mi contexto:
+[PEGA AQUÍ LA FICHA DE PLANEACIÓN]
+
+Soy gerente de: [ÁREA O GERENCIA]
+Acuerdos del taller (MEGA 2030 e hitos 2027 por pilar):
+[PEGA AQUÍ LOS ACUERDOS]
+
+Resultados del taller de riesgos estratégicos:
+[RESUMEN DEL TALLER DE RIESGOS]
+
+Prepara una sesión de 90 minutos con mi equipo para definir nuestros OKR 2027:
+1. Agenda con tiempos.
+2. Los hitos corporativos a los que mi área aporta de forma directa y los que solo habilita.
+3. Los riesgos del mapa que dependen de mi área.
+4. Un borrador de 2 a 3 objetivos con 2 a 4 resultados clave cada uno, para discutir (no para imponer). Marca cada resultado clave como comprometido o aspiracional.
+5. Las preguntas que debo hacerle al equipo para mejorar el borrador.
+No inventes cifras: deja [LÍNEA BASE] donde falte un dato.
 ```

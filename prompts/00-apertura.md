@@ -5,10 +5,10 @@ Prompts escritos para funcionar en Microsoft Copilot, ChatGPT, Claude o Gemini. 
 ### [prompt] ficha-planeacion · Construye la ficha de planeación
 > Primer ejercicio del taller. 10 minutos. Pega lo que ya existe: frentes estratégicos, renuncias, cifras de base. Sin datos personales.
 ```txt
-Vamos a fijar metas corporativas para 2027 y para el horizonte de largo plazo. Antes de proponer nada, ayúdame a construir una FICHA DE PLANEACIÓN que usaremos como contexto en todo el taller.
+Vamos a acordar una MEGA (Meta Grande y Ambiciosa) al 2030 y los hitos de finales de 2027 en cinco pilares: rentabilidad, sostenibilidad, sistemas y procesos, personas y enfoque de largo plazo. Antes de proponer nada, ayúdame a construir una FICHA DE PLANEACIÓN que usaremos como contexto en todo el taller.
 
 Esto es lo que tengo (puede estar desordenado):
-[PEGA AQUÍ NOTAS, FRENTES ESTRATÉGICOS, RENUNCIAS, CIFRAS DE BASE Y ESTADO DEL MAPA DE PROCESOS]
+[PEGA AQUÍ NOTAS, FRENTES ESTRATÉGICOS, RENUNCIAS, CIFRAS DE BASE, RESULTADOS DEL TALLER DE RIESGOS Y ESTADO DEL MAPA DE PROCESOS]
 
 Organízalo en este formato y marca con "POR CONFIRMAR" todo lo que no esté en mi información. No inventes cifras ni nombres.
 
@@ -18,10 +18,11 @@ FICHA DE PLANEACIÓN
 3. Metas ya definidas o propuestas (con su estado: firme / por afinar)
 4. Frentes estratégicos 2027 por vertical (incluye renuncias)
 5. Línea base 2026 disponible (indicador, valor, fuente)
-6. Horizonte de largo plazo (año) y aspiración, si existe
+6. Horizonte de largo plazo (año) y MEGA o aspiración, si existe
 7. Estado del mapa de procesos (áreas, misión, indicadores)
-8. Restricciones conocidas (caja, inversión, capacidad, regulación)
-9. Preguntas abiertas que debemos resolver hoy
+8. Riesgos estratégicos priorizados y su pilar
+9. Restricciones conocidas (caja, inversión, capacidad, regulación)
+10. Preguntas abiertas que debemos resolver hoy
 
 Al final, dime las 5 preguntas más importantes que faltan para fijar metas con criterio.
 ```

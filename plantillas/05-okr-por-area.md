@@ -35,7 +35,8 @@ Cada área fija entre 2 y 3 objetivos para 2027, con 2 a 4 resultados clave cada
 
 ## Revisión antes de aprobar
 
-- [ ] Cada objetivo se conecta con una meta corporativa o de la vertical.
+- [ ] Cada objetivo se conecta con un pilar y un hito 2027 acordado (o con la MEGA 2030).
+- [ ] Si el área es dueña de un riesgo priorizado, al menos un resultado clave lo reduce.
 - [ ] Los resultados clave miden resultado, no actividad.
 - [ ] Todos tienen línea base, meta, fecha y dueño.
 - [ ] Máximo 3 objetivos y 4 resultados clave por objetivo.

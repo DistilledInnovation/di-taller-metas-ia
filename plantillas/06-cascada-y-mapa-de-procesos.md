@@ -5,7 +5,7 @@
 | Nivel | Qué se fija | Quién lo aprueba | Seguimiento |
 |---|---|---|---|
 | Corporativo | Cinco metas 2027 y ruta al horizonte | Comité directivo | Trimestral |
-| Vertical | Metas de la vertical en los cinco objetivos, consolidables | Comité directivo | Mensual |
+| Vertical | Metas de la vertical en los cinco pilares, consolidables | Comité directivo | Mensual |
 | Área o proceso | OKR 2027 conectados a la misión e indicadores del mapa de procesos | Líder de vertical | Mensual |
 | Equipo | OKR del equipo y acciones del trimestre | Líder de área | Quincenal o mensual |
 
@@ -17,7 +17,7 @@
 
 ## Matriz de contribución
 
-D = dueño (uno por objetivo) · C = contribuye
+D = dueño (uno por pilar) · C = contribuye
 
 | Área o proceso | Rentabilidad | Sostenibilidad | Sistemas y procesos | Personas | Enfoque de largo plazo |
 |---|---|---|---|---|---|
@@ -27,10 +27,10 @@ D = dueño (uno por objetivo) · C = contribuye
 
 ## Prueba de suficiencia
 
-Para cada objetivo:
+Para cada pilar:
 1. ¿Tiene un dueño y solo uno?
 2. ¿Las áreas que contribuyen son suficientes para lograr la meta si cumplen?
-3. ¿Hay áreas que no aportan a ningún objetivo? ¿Qué aportan entonces?
+3. ¿Hay áreas que no aportan a ningún pilar? ¿Qué aportan entonces?
 4. ¿La suma de las metas de las verticales da la meta corporativa?
 
 ## Calendario sugerido de la cascada
