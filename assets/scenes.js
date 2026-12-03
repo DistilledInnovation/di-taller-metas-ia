@@ -89,7 +89,7 @@ const ICO_PAUSE = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" s
 })();
 
 const objs = () => (window.DI_OBJ ? window.DI_OBJ() : []);
-const vname = i => (window.DI_VN ? window.DI_VN(i) : (i ? 'Vertical B' : 'Vertical A'));
+const vname = i => (window.DI_VN ? window.DI_VN(i) : (i ? 'Consumo Masivo' : 'Industrial'));
 const ctrlButtons = (el, items, onPick) => { el.innerHTML = items.map((t, i) => `<button data-i="${i}">${t}</button>`).join(''); el.onclick = e => { const b = e.target.closest('button'); if (b) onPick(+b.dataset.i, true); }; return i => [...el.children].forEach((b, j) => b.classList.toggle('on', j === i)); };
 
 /* ============ B1 · dos verticales, una meta ============ */
@@ -114,7 +114,7 @@ const ctrlButtons = (el, items, onPick) => { el.innerHTML = items.map((t, i) => 
   grp.add(pts);
   const panel = document.getElementById('suma-panel');
   const TXT = [
-    ['Por vertical', 'Cada vertical aporta a los cinco objetivos con su propio tamaño, margen y ritmo. Son dos negocios distintos: sumarlos exige reglas explícitas.'],
+    ['Por vertical', 'Cada vertical aporta a los cinco objetivos con su propio tamaño, margen y ritmo. Son dos verticales distintas, cada una con varios negocios: sumarlas exige reglas explícitas.'],
     ['Consolidado', 'La meta corporativa es la consolidación: promedio ponderado por ventas en rentabilidad, incluida la caja (menos lo que no se asigna a ninguna vertical), e hitos comunes o sumados en sostenibilidad, sistemas, personas y largo plazo.']
   ];
   let st = 0, auto = !reduce, t0 = 0, k = 0;

@@ -41,7 +41,7 @@ window.DI_PROMPTS = {
  },
  "dos-verticales": {
   "tipo": "prompt",
-  "titulo": "Cómo sumar dos negocios distintos",
+  "titulo": "Cómo sumar dos verticales distintas",
   "nota": "Para entender la mezcla antes de fijar metas.",
   "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nLa empresa tiene dos verticales con enfoques distintos. Ayúdame a definir cómo se consolidan las metas:\n1. Para cada objetivo, ¿la meta corporativa es una suma, un promedio ponderado o un hito común? Explica la fórmula.\n2. ¿Qué costos o áreas son compartidos y cómo deberían asignarse (o no) a cada vertical?\n3. ¿Qué efecto tiene la mezcla de ventas? Muestra con un ejemplo numérico simple (marcado como EJEMPLO) cómo cambia el margen consolidado si una vertical crece más rápido que la otra.\n4. Qué reglas de consolidación propones escribir en el documento de metas.",
   "archivo": "prompts/01-punto-de-partida.md",
@@ -195,7 +195,7 @@ window.DI_PROMPTS = {
   "tipo": "prompt",
   "titulo": "Define el hito de personas 2027",
   "nota": "Construye sobre lo que se hizo en 2026.",
-  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nLo que hicimos en personas en 2026 y lo que sabemos hoy:\n[PEGA AQUÍ HITOS 2026, RESULTADOS DE MEDICIONES Y PLAN DE ACCIÓN, SI EXISTEN]\n\nEn el taller de riesgos, los cuatro riesgos de personas quedaron priorizados por Presidencia:\n- 4 Capacidad organizacional deficiente (alto): brechas de competencias (vertical industrial, IA), procesos que trabajan como islas, decisiones reactivas.\n- 14 Estrategia de talento humano (moderado): rotación de personal capacitado, fuga de conocimiento crítico, faltan perfiles comerciales.\n- 15 Accidentes laborales por alto riesgo previsible (moderado): manipulación de litio, alturas y equipos energizados.\n- 22 Transformación cultural (moderado): resistencia al cambio en líderes, comunicación insuficiente, roles poco alineados.\n\n1. Propón 3 opciones de hito 2027 que construyan sobre lo hecho (no que empiecen de cero) y que reduzcan uno o más de estos riesgos.\n2. Para cada opción: entregable verificable, fecha, evidencia, dueño, riesgo que reduce y cómo se conecta con rentabilidad o sistemas (Personas + Sistemas y procesos = Rentabilidad).\n3. Recomienda una y explica por qué.\n4. Si no hay información de resultados de 2026, dime qué debo traer para decidir.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nLo que hicimos en personas en 2026 y lo que sabemos hoy:\n[PEGA AQUÍ HITOS 2026, RESULTADOS DE MEDICIONES Y PLAN DE ACCIÓN, SI EXISTEN]\n\nEn el taller de riesgos, los cuatro riesgos de personas quedaron priorizados por Presidencia:\n- 4 Capacidad organizacional deficiente (alto): brechas de competencias (vertical Industrial, IA), procesos que trabajan como islas, decisiones reactivas.\n- 14 Estrategia de talento humano (moderado): rotación de personal capacitado, fuga de conocimiento crítico, faltan perfiles comerciales.\n- 15 Accidentes laborales por alto riesgo previsible (moderado): manipulación de litio, alturas y equipos energizados.\n- 22 Transformación cultural (moderado): resistencia al cambio en líderes, comunicación insuficiente, roles poco alineados.\n\n1. Propón 3 opciones de hito 2027 que construyan sobre lo hecho (no que empiecen de cero) y que reduzcan uno o más de estos riesgos.\n2. Para cada opción: entregable verificable, fecha, evidencia, dueño, riesgo que reduce y cómo se conecta con rentabilidad o sistemas (Personas + Sistemas y procesos = Rentabilidad).\n3. Recomienda una y explica por qué.\n4. Si no hay información de resultados de 2026, dime qué debo traer para decidir.",
   "archivo": "prompts/04-hitos-2027.md",
   "modulo": "04-hitos-2027"
  },
@@ -235,7 +235,7 @@ window.DI_PROMPTS = {
   "tipo": "prompt",
   "titulo": "Baja las metas corporativas a cada vertical",
   "nota": "Primer nivel de la cascada.",
-  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nMetas corporativas 2027:\n[PEGA AQUÍ LAS METAS]\n\n1. Para cada vertical, propón su meta en cada objetivo, de forma que la suma (o la consolidación acordada) dé la meta corporativa.\n2. Muestra la prueba: tabla con vertical A, vertical B, gastos no asignados y consolidado.\n3. Indica qué metas son comunes a ambas verticales (por ejemplo, un hito de personas) y cuáles son propias.",
+  "texto": "Mi contexto:\n[PEGA AQUÍ LA FICHA DE PLANEACIÓN]\n\nMetas corporativas 2027:\n[PEGA AQUÍ LAS METAS]\n\n1. Para cada vertical, propón su meta en cada objetivo, de forma que la suma (o la consolidación acordada) dé la meta corporativa.\n2. Muestra la prueba: tabla con Industrial, Consumo Masivo, gastos no asignados y consolidado.\n3. Indica qué metas son comunes a ambas verticales (por ejemplo, un hito de personas) y cuáles son propias.",
   "archivo": "prompts/05-cascada.md",
   "modulo": "05-cascada"
  },

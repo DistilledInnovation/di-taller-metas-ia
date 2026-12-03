@@ -17,7 +17,7 @@
 
   /* ---------- Nombres de la sesión ---------- */
   const DEF_OBJ = ['Rentabilidad', 'Sostenibilidad', 'Sistemas y procesos', 'Personas', 'Enfoque de largo plazo'];
-  const names = store.get('names', { empresa: 'TRONEX', v1: 'Vertical industrial', v2: 'Segunda vertical', objs: DEF_OBJ.slice() });
+  const names = store.get('names', { empresa: 'TRONEX', v1: 'Industrial', v2: 'Consumo Masivo', objs: DEF_OBJ.slice() });
   const OBJ = [
     { ic: 'trending-up', c: '#00FFCC', tipo: 'Número', mide: 'Utilidad operacional sobre ventas: 3 % como dato global, por afinar. Incluye la caja, donde está el riesgo de liquidez.' },
     { ic: 'shield', c: '#469DE6', tipo: 'Hito (o número)', mide: 'Qué tan preparado está el negocio frente al entorno: competencia, riesgo político, demanda, infraestructura, clima y grupos de interés.' },
@@ -26,7 +26,8 @@
     { ic: 'telescope', c: '#7fd3ff', tipo: 'Hito', mide: 'Implementación de la estrategia e innovación. La MEGA 2030 y su escalera de hitos son su control.' }
   ];
   const on = (n) => names.objs[n] || DEF_OBJ[n];
-  const vn = i => i === 0 ? (names.v1 || 'Vertical A') : (names.v2 || 'Vertical B');
+  { const G = ['', 'Vertical industrial', 'Segunda vertical', 'Vertical A', 'Vertical B', 'Vertical 1', 'Vertical 2']; if (G.includes(names.v1)) names.v1 = 'Industrial'; if (G.includes(names.v2)) names.v2 = 'Consumo Masivo'; }
+  const vn = i => i === 0 ? (names.v1 || 'Industrial') : (names.v2 || 'Consumo Masivo');
   window.DI_OBJ = () => OBJ.map((o, i) => ({ ...o, t: on(i) }));
   window.DI_VN = vn;
 
@@ -77,7 +78,7 @@ ${DEF_OBJ.map((t, o) => `${t}: ` + RISKS.filter(r => r.o === o).map(r => `${r.n}
   /* ---------- Ficha de planeación ---------- */
   const FICHA_TAG = '[PEGA AQUÍ LA FICHA DE PLANEACIÓN]';
   const FICHA_TPL = `FICHA DE PLANEACIÓN · TRONEX
-1. Empresa y verticales: TRONEX tiene dos verticales; una es industrial. La otra y el peso de cada una en ventas: POR COMPLETAR.
+1. Empresa y verticales: TRONEX tiene dos verticales, Industrial y Consumo Masivo, cada una con varios negocios. Peso de cada una en ventas: POR COMPLETAR.
 2. Pilares estratégicos y cómo se miden:
    - Rentabilidad (incluye caja): utilidad operacional (operating income) sobre ventas. Caja: indicador por elegir en el taller (riesgo de liquidez priorizado).
    - Sostenibilidad: capacidad de sostener el negocio frente al entorno (competencia, riesgo político, demanda, infraestructura, clima, grupos de interés). Se mide con hitos; por validar.
@@ -111,7 +112,7 @@ Mi gerencia: POR COMPLETAR.`;
   updateFicha();
   const paintNames = () => {
     $('#names').innerHTML = `<label>Empresa<input data-n="empresa" value="${esc(names.empresa)}" placeholder="Nombre de la empresa"></label>
-      <label>Vertical 1<input data-n="v1" value="${esc(names.v1)}"></label><label>Vertical 2<input data-n="v2" value="${esc(names.v2)}"></label>
+      <label>Vertical Industrial<input data-n="v1" value="${esc(names.v1)}"></label><label>Vertical Consumo Masivo<input data-n="v2" value="${esc(names.v2)}"></label>
       ${names.objs.map((o, i) => `<label>Objetivo ${i + 1}<input data-o="${i}" value="${esc(o)}"></label>`).join('')}`;
   };
   $('#names').addEventListener('change', e => {

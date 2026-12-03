@@ -12,7 +12,7 @@ Metas corporativas 2027:
 [PEGA AQUÍ LAS METAS]
 
 1. Para cada vertical, propón su meta en cada objetivo, de forma que la suma (o la consolidación acordada) dé la meta corporativa.
-2. Muestra la prueba: tabla con vertical A, vertical B, gastos no asignados y consolidado.
+2. Muestra la prueba: tabla con Industrial, Consumo Masivo, gastos no asignados y consolidado.
 3. Indica qué metas son comunes a ambas verticales (por ejemplo, un hito de personas) y cuáles son propias.
 ```
 

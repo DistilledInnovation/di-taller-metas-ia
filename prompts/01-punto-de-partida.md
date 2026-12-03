@@ -16,7 +16,7 @@ Estos son los frentes estratégicos 2027 de cada vertical, incluidas las renunci
 No inventes frentes. Si algo no está claro, pregúntalo.
 ```
 
-### [prompt] dos-verticales · Cómo sumar dos negocios distintos
+### [prompt] dos-verticales · Cómo sumar dos verticales distintas
 > Para entender la mezcla antes de fijar metas.
 ```txt
 Mi contexto:

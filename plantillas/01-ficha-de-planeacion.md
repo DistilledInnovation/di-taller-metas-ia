@@ -4,7 +4,7 @@ Es el contexto que la IA necesita para ayudar bien. En el sitio, el botón "Usar
 
 ```txt
 FICHA DE PLANEACIÓN · TRONEX
-1. Empresa y verticales: TRONEX tiene dos verticales; una es industrial. La otra y el peso de cada una en ventas: POR COMPLETAR.
+1. Empresa y verticales: TRONEX tiene dos verticales, Industrial y Consumo Masivo, cada una con varios negocios. Peso de cada una en ventas: POR COMPLETAR.
 2. Pilares estratégicos y cómo se miden:
    - Rentabilidad (incluye caja): utilidad operacional (operating income) sobre ventas. Caja: indicador por elegir en el taller (riesgo de liquidez priorizado).
    - Sostenibilidad: capacidad de sostener el negocio frente al entorno (competencia, riesgo político, demanda, infraestructura, clima, grupos de interés). Se mide con hitos; por validar.
